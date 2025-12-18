@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upcoming Pujas</title>
+    <link rel="stylesheet" href="assets/css/poojaBooking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "nsotq330nv");
+    </script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W9L6JFR6');</script>
+<!-- End Google Tag Manager -->
+
+<script>
+  function trackEvent(itemName, itemTitle, itemLocation, redirectURL) {
+    // Prepare product data
+    var productId = itemName.toLowerCase().replace(/\s+/g, '_'); // e.g., satyanarayan_katha_puja
+    var productPrice = 501; // Set the price here as per puja
+    var productLocation = itemLocation || "Temple"; // Default fallback
+
+    // Push view_item event to dataLayer
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'view_item',
+      ecommerce: {
+        currency: 'INR',
+        value: productPrice,
+        items: [{
+          item_id: productId,
+          item_name: itemName,
+          price: productPrice,
+          item_location: productLocation,
+          item_category: 'Puja Service'
+        }]
+      }
+    });
+
+    // Optional: delay redirection to ensure dataLayer push
+    setTimeout(function () {
+      window.location.href = redirectURL;
+    }, 300); // 300ms delay to let GTM capture event
+  }
+</script>
+
+</head>
+<style>
+
+    body {
+        
+        background: #faf5eb;
+        overflow-x: hidden;
+        padding-top: 80px;
+    }
+
+    .nav-gradient {
+        background: linear-gradient(to right, #ff9933, #ff5733);
+    }
+
+    nav {
+        z-index: 1000;
+    }
+
+    
+</style>
+<body class="bg-[#FEF7ED] to-white min-h-screen">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W9L6JFR6"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Navigation Bar -->
+<nav class="fixed w-full h-16 md:h-20 bg-white shadow-lg top-0">
+    <div class="container mx-auto px-4 md:px-6 py-2 md:py-4">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center  md:gap-4">
+                <a href="./index.html">
+            <div class="flex items-center gap-2 md:gap-4">
+              <img
+                src="./assets/img/sanskritiyam.png"
+                alt="Om Logo"
+                class="h-12 scale-145 md:h-14"
+              />
+              <div>
+                <h1 class="text-xl md:text-2xl font-bold text-orange-600">
+                  Sanskritiyam 
+                </h1>
+                
+              </div>
+            </div>
+          </a>
+          <a href="./poojaBookingHindi.html">
+                <button class="lg:hidden bg-gradient-to-r from-orange-500 to-orange-600 text-white px-1 mx-5 text-xs md:px-6 py-2 md:py-2.5 rounded-full hover:shadow-lg transition">
+                    हिन्दी 
+                </button>
+                </a>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="./index.html" class="text-gray-700 hover:text-orange-500 transition"
+              >Home</a
+            >
+              <a
+                href="./poojaBooking.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Pujas</a
+              >
+              <a
+                href="./Mala%20Jap.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Mala Jaap</a
+              >
+             <a
+                href="./chadhawa.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >chadhavas</a
+              >
+              <a
+                href="./Blogs/blog1.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Blogs</a
+              >
+                   <a href="./poojaBooking.html">
+                
+                </a>
+                <a href="./poojaBookingHindi.html">
+                    <button class=" bg-gradient-to-r from-orange-500 to-orange-600 text-white px-2 text-md md:px-6 py-2 md:py-2.5 rounded-full hover:shadow-lg transition">
+                        In Hindi
+                    </button>
+                </a>
+            </div>
+
+            <div class="md:hidden">
+                <button id="mobileMenuBtn" class="text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-white shadow-lg">
+            <div class="flex flex-col space-y-4 p-4">
+                <a href="/index.html" class="text-gray-700 hover:text-orange-500 transition"
+              ></a
+            >
+              <a
+                href="./poojaBooking.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Pujas</a
+              >
+              <a
+                href="./Mala%20Jap.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Mala Jaap</a
+              >
+              <a
+                href="./chadhawa.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >chadhavas</a
+              >
+              <a
+                href="./Blogs/blog1.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Blogs</a
+              >
+               
+            </div>
+        </div>
+    </div>
+</nav>
+<script>
+    // Mobile menu functionality
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    let isMenuOpen = false;
+
+    mobileMenuBtn.addEventListener('click', () => {
+        isMenuOpen = !isMenuOpen;
+        
+        // Toggle menu visibility
+        mobileMenu.classList.toggle('hidden');
+        
+        // Toggle icon between bars and times
+        const menuIcon = mobileMenuBtn.querySelector('i');
+        menuIcon.classList.remove(isMenuOpen ? 'fa-bars' : 'fa-times');
+        menuIcon.classList.add(isMenuOpen ? 'fa-times' : 'fa-bars');
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target) && !isMenuOpen) {
+            mobileMenu.classList.add('hidden');
+            const menuIcon = mobileMenuBtn.querySelector('i');
+            menuIcon.classList.remove('fa-times');
+            menuIcon.classList.add('fa-bars');
+            isMenuOpen = false;
+        }
+    });
+</script>
+
+
+<!-- Bottom Navigation Bar with Upcoming Puja Timer -->
+<div class="fixed bottom-0 left-0 w-full bg-white shadow-lg border-t border-orange-100 z-50">
+   
+
+      <!-- Bottom Navigation -->
+      <!-- Bottom Navigation -->
+      <div class="container mx-auto px-4 py-1 md:hidden">
+        <div class="flex items-center justify-between">
+          <a
+            href="./index.html" 
+            class="flex flex-col items-center text-orange-500 transition"
+          >
+            <i class="fas fa-home text-md"></i>
+            <span class="text-[10px] mt-0.5">Home</span>
+          </a>
+            <a
+              href="./poojaBooking.html"
+              class="flex flex-col items-center text-orange-600 hover:text-orange-500 transition"
+            >
+             <img src="../assets/img/icons/om.png" class="w-6 h-6 text-cyan-500 " />
+              <span class="text-[10px] active:text-orange-500 mt-0.5"
+                >Pujas</span
+              >
+            </a>
+          <a
+            href="./chadhawa.html"
+            class="flex flex-col items-center text-orange-600 hover:text-orange-500 transition"
+          >
+            <i class="fas fa-gift text-md"></i>
+            <span class="text-[10px] active:text-orange-500 mt-0.5"
+              >Chadhavas</span
+            >
+          </a>
+          <a
+            href="./Mala%20Jap.html"
+            class="flex flex-col items-center text-gray-600 hover:text-orange-500 transition"
+          >
+            <img src="../assets/img/icons/rudraksh.png" class="w-8 h-8 text-cyan-500 animate-spin duration-[5s] drop-shadow-md" />
+
+            <span class="text-[10px] active:text-orange-500 mt-0.5">Mala Jaap</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+<div class="puja-header text-center  mt-[8px]">
+    <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Book Pujas</h1>
+    <div class="w-24 h-1 bg-orange-500 mx-auto rounded-full"></div>
+</div>
+
+       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+<!-- Puja Card -->
+<div class="max-w-md mx-auto bg-white rounded-2xl shadow-xl overflow-hidden transition-transform hover:scale-[1.02]">
+  
+  <!-- Image Section -->
+  <div class="relative">
+    <img 
+      src="newimg/MangalaGauri.webp"
+      
+      alt="Mangala Gauri Mandir Kashi" 
+      class="w-full h-64 object-cover">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+  </div>
+
+  <!-- Content Section -->
+  <div class="p-6 space-y-4">
+    
+    <!-- Title -->
+    <h2 class="text-xl font-bold text-gray-800">
+      Mangala Gauri Mandir Kashi - Puja for Marriage
+    </h2>
+
+    <!-- Details -->
+    <div class="flex items-center text-sm text-gray-600 gap-2">
+      <!-- Location Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-orange-500" fill="currentColor" viewBox="0 0 384 512">
+        <path d="M168 0C75.1 0 0 75.1 0 168c0 87.3 135.5 250.6 160.6 278.5a24 24 0 0 0 34.8 0C248.5 418.6 384 255.3 384 168 384 75.1 308.9 0 216 0h-48zm0 240a72 72 0 1 1 0-144 72 72 0 0 1 0 144z"/>
+      </svg>
+      <span>Mangala Gauri Temple, Kashi</span>
+    </div>
+
+    <!-- CTA Button -->
+    <a 
+      href="./MangalaGauriMandir/ManglaGori-Eng.html" 
+      onclick="trackEvent('Maa Mangala Gauri Mandir', 'Maa Mangala Gauri Mandir', 'Temple', './MangalaGauriMandir/ManglaGori-Eng.html')"
+      class="block">
+      <button 
+        class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+        Participate Now
+      </button>
+    </a>
+
+  </div>
+</div>
+
+  <!-- Hanuman Garhi Mandir Card -->
+  <div data-mandir-id="10" data-mandir="Hanuman Garhi Mandir" data-page-url="./HanumanGarhiMandir/hanuman-garhi-eng.html" class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/HanumanGarhi.webp" alt="Hanuman Garhi Mandir" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">Hanuman Garhi Mandir - Protection & Strength Puja</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>Hanuman Garhi, Ayodhya</span>
+      </div>
+      <a href="./HanumanGarhiMandir/hanuman-garhi-eng.html">
+        <button onclick="trackEvent('Hanuman Garhi Mandir', 'Hanuman Garhi Mandir', 'Temple', './HanumanGarhiMandir/hanuman-garhi-eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Satyanarayan Katha Puja Card -->
+  <div data-mandir-id="11" data-mandir="Satyanarayan Katha Puja" data-page-url="./SatyanarayanKatha/satyanarayan-katha-eng.html" class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/SatyanarayanKatha.webp" alt="Satyanarayan Katha Puja" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">Satyanarayan Katha Puja - Prosperity & Blessings</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>Sacred Venue, Kashi</span>
+      </div>
+      <a href="./SatyanarayanKatha/satyanarayan-katha-eng.html">
+        <button onclick="trackEvent('Satyanarayan Katha Puja', 'Satyanarayan Katha Puja', 'Temple', './SatyanarayanKatha/satyanarayan-katha-eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Template Card Start -->
+  <!-- Add more cards by duplicating this block and changing content -->
+  <div data-mandir-id="2" data-mandir="Santaneshwar Mahadev" data-page-url="/SanteshwarMandir/SanteshwarMandir-Eng.html" class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/SantaneshwarMahadev.webp" alt="Santaneshwar Mahadev Temple" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">Santaneshwar Mahadev Rudrabhishek Puja</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>Santaneshwar Mahadev, Kashi</span>
+      </div>
+      <a href="./SanteshwarMandir/SanteshwarMandir-Eng.html">
+        <button onclick="trackEvent('Santaneshwar Mahadev', 'Santaneshwar Mahadev', 'Temple', './SanteshwarMandir/SanteshwarMandir-Eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+  <!-- Template Card End -->
+
+  <!-- Repeat for other temples -->
+
+  <!-- Mahamrityunjaya Card -->
+  <div data-mandir-id="3" data-mandir="Mrityunjay Mahadev Mandir" data-page-url="/MrityunjayMandir/MrityuMahadev-Eng.html" class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/MahamrityunjayaMandir.webp" alt="Mrityunjay Mahadev Temple" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">Mahamrityunjaya Mantra Chanting & Rudrabhishek</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>Mrityu Mahadev Temple, Varanasi</span>
+      </div>
+      <a href="./MrityunjayMandir/MrityuMahadev-Eng.html">
+        <button onclick="trackEvent('Mrityunjay Mahadev', 'Mrityunjay Mahadev', 'Temple', './MrityunjayMandir/MrityuMahadev-Eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Rinmukteshwar Card -->
+  <div class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/Rinamukteshwar.webp" alt="Rinamukteshwar Mahadev Temple" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">Rinamukteshwar Mahadev Mandir Puja</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>Rinamukteshwar Mahadev Temple, Kashi</span>
+      </div>
+      <a href="./RinmukteshwarMandir/RinMukhteshawarMandir-Eng.html">
+        <button onclick="trackEvent('Rinmukteshwar Mahadev', 'Rinmukteshwar Mahadev', 'Temple', './RinmukteshwarMandir/RinMukhteshawarMandir-Eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Batuk Bhairav / Kamakhya Card -->
+  <div class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/MaaKamakhya.webp" alt="Kamakhya Devi Temple" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">Maa Kamakhya Devi Mandir</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>Maa Kamakhya Devi Mandir, Kashi</span>
+      </div>
+      <a href="./MaaKamakhyaMandir/MaakamakhyaMandir-Eng.html">
+        <button onclick="trackEvent('Maa Kamakhya Mandir', 'Maa Kamakhya Mandir', 'Temple', './MaaKamakhyaMandir/MaakamakhyaMandir-Eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Chintamani Ganesh Card -->
+  <div class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/Chintamani.webp" alt="Chintamani Ganesh Temple" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">Chintamani Ganesh Puja</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>Chintamani Ganesh Mandir, Kashi</span>
+      </div>
+      <a href="./ChintaamaniGaneshMandir/ChinamaniGaneshMandir-Eng.html">
+        <button onclick="trackEvent('Chintamani Ganesh Mandir', 'Chintamani Ganesh Mandir', 'Temple', './ChintaamaniGaneshMandir/ChinamaniGaneshMandir-Eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+
+  <!-- Batuk Bhairav / Kamakhya Card -->
+  <div class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/batukbhairav.webp" alt="kaalbhairav" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">Batuk Bhairav Mandir</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>Batuk Bhairav Mandir, Kashi</span>
+      </div>
+      <a href="BatuknathMandir/Batuknath-Eng.html">
+        <button onclick="trackEvent('Maa Kamakhya Mandir', 'Maa Kamakhya Mandir', 'Temple', 'BatuknathMandir/Batuknath-Eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+
+
+  <!-- Gauri Kedar Mahadev -->
+  <div data-mandir="GauriKedareshwar Mahadev" class="puja-card bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-transform duration-300">
+    <div class="relative">
+      <img src="newimg/GauriKedareshwar.webp" alt="Gauri Kedar Mahadev Temple" class="w-full h-64 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+    <div class="p-6">
+      <h2 class="text-xl font-bold text-gray-800 mb-3">GauriKedareshwar Mahadev Rudrabhishek Puja</h2>
+      <div class="flex items-center text-gray-600 mb-4">
+        <i class="fas fa-map-marker-alt text-orange-500 mr-3"></i>
+        <span>GauriKedareshwar Mahadev Mandir, Kashi</span>
+      </div>
+      <a href="./GauriKedarMandir/GuariKedarMandir-Eng.html">
+        <button onclick="trackEvent('Gauri Kedar Mandir', 'Gauri Kedar Mandir', 'Temple', './GauriKedarMandir/GuariKedarMandir%20-Eng.html')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-3 rounded-xl text-sm font-medium hover:from-orange-600 hover:to-orange-700 transition-colors shadow-lg hover:shadow-xl">
+          Participate Now
+        </button>
+      </a>
+    </div>
+  </div>
+<script>
+  const urlParams = new URLSearchParams(window.location.search);
+  const score = parseInt(urlParams.get('score'));
+
+  if (score) {
+    // स्कोर के अनुसार पूजा सजेस्ट करें
+    let suggestion = "";
+    if (score <= 100) {
+      suggestion = "आपके लिए दीपदान और संकल्प पूजा श्रेष्ठ है।";
+    } else if (score <= 140) {
+      suggestion = "रुद्राभिषेक या गुरु मंत्र जाप बुक करें।";
+    } else if (score <= 170) {
+      suggestion = "अनुष्ठान एवं विशेष पूजा आपकी स्थिति के अनुसार उपयुक्त है।";
+    } else {
+      suggestion = "आपके लिए ध्यान साधना, गुरु मार्ग और दीक्षा अनुशंसा की जाती है।";
+    }
+    document.getElementById("suggestion").innerText = suggestion;
+  }
+</script>
+
+</div>
+
+
+<!-- Footer -->
+    <!-- Footer -->
+    <footer class="bg-[#FEF7ED] text-black pt-16 pb-6">
+      <div class="container mx-auto px-4 md:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="space-y-4">
+            
+            <p class=" text-gray-900">
+             <strong class="text-orange-600">Sanskritiyam </strong>  is a sacred platform devoted to reconnecting devotee with Bharat’s spiritual roots.
+We help you easily connect with Temples, Trusted Pandits, and Holy Tirth Kshetras for authentic online and offline puja services.
+Bringing tradition to your fingertips  with Shraddha, Seva, and Sanskriti.
+
+            </p>
+
+            <p class="text-gray-900">Made with 🙏 in Bharat</p>
+          </div>
+
+          <div>
+            <h3 class="text-orange-600 font-bold mb-4">Our Services</h3>
+            <div class="space-y-2">
+              <a
+                href="./poojaBooking.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Pooja</a
+              >
+              <a
+                href="./chadhawa.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Chadhawa</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-orange-600 font-bold mb-4">Legal</h3>
+            <div class="space-y-2">
+              <a
+                href="./PrivacyPolicy.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Privacy Policy</a
+              >
+              <a
+                href="./TermsandCondition.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Terms and Conditions</a
+              >
+              <a
+                href="./ReturnPolicy.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Return and Refund Policy</a
+              >
+              <a
+                href="./Shipingpolicy.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Shipping Policy</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-orange-600 font-bold mb-4">Follow us on</h3>
+            <div class="flex gap-4 mb-6">
+              <a
+                href="https://www.youtube.com/@hindumandirpuja"
+                class="text-gray-900 hover:text-black transition"
+                ><i class="fab fa-youtube text-xl"></i
+              ></a>
+              <a
+                href="https://m.facebook.com/p/Hindumandirpuja-61560055623213/"
+                class="text-gray-900 hover:text-black transition"
+                ><i class="fab fa-meta text-xl"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/hindumandirpuja/?hl=en"
+                class="text-gray-900 hover:text-black transition"
+                ><i class="fab fa-instagram text-xl"></i
+              ></a>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Contact</h3>
+            <div class="space-y-2 text-gray-900">
+              <p>Varanasi U.P  221001</p>
+              <p>Mobile number 8009018678</p>
+              <p>📧 sanskritiyamofficial@gmail.com</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-800 mt-12 pt-6 text-center text-gray-900"
+        >
+          &copy; 2024 Hindu Mandir Puja Pvt Ltd.
+        </div>
+      </div>
+    </footer>
+
+</body>
+</html>

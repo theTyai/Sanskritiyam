@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Receipt</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-MQ2K25VN');</script>
+  <!-- End Google Tag Manager -->
+   
+   <!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src='https://connect.facebook.net/en_US/fbevents.js';
+  s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+
+  fbq('init', '808518914545478'); // Your Pixel ID
+  fbq('track', 'PageView');
+</script>
+
+<script>
+  // 👇 Replace this with your actual dynamic variable
+  var razorpayAmount = 1551; // This should be dynamic (from server or JS)
+
+  fbq('track', 'Purchase', {
+    value: razorpayAmount,
+    currency: 'INR'
+  });
+</script>
+
+<noscript>
+  <img height="1" width="1" style="display:none"
+       src="https://www.facebook.com/tr?id=808518914545478&ev=PageView&noscript=1"/>
+</noscript>
+  <!-- End Meta Pixel Code -->
+  
+  </head>
+  <body class="bg-gradient-to-br from-gray-100 to-gray-200 min-h-screen flex items-center justify-center font-sans">
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQ2K25VN"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+    <div class="container bg-white rounded-2xl shadow-xl p-8 max-w-3xl w-full mx-4 my-8">
+      <!-- Header -->
+      <div class="flex justify-center mb-6">
+        <img src="../assets/img/landing-page/logo hindu.png" alt="Hindu Mandir Puja Logo" class="h-20">
+      </div>
+      <h1 class="text-3xl font-bold text-center text-red-800 mb-4">Hindu Mandir Puja</h1>
+      <h2 class="text-2xl font-semibold text-center text-red-600 mb-8">Payment Receipt</h2>
+
+      <!-- Receipt Details -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+        <div>
+          <p><strong>Receipt Date:</strong> <span id="receiptDate"></span></p>
+          <p><strong>Transaction ID:</strong> <span id="transactionId"></span></p>
+          <p><strong>Event:</strong> <span id="eventName"></span></p>
+          <p><strong>Name:</strong> <span id="name"></span></p>
+        </div>
+        <div>
+          <p><strong>Phone:</strong> <span id="phone"></span></p>
+          <p><strong>Gotra:</strong> <span id="gotra"></span></p>
+          <p><strong>Address:</strong> <span id="address"></span></p>
+          <p><strong>Payment Date:</strong> <span id="paymentDate"></span></p>
+          <p><strong>Amount Paid:</strong> ₹<span id="amount"></span></p>
+        </div>
+      </div>
+      
+      <!-- Additional Fields -->
+      <h3 class="text-xl font-semibold text-red-600 mb-4">Additional Details</h3>
+      <div id="additionalFieldsDisplay" class="mb-8"></div>
+
+      <!-- Cart Items -->
+      <h3 class="text-xl font-semibold text-red-600 mb-4">Cart Items</h3>
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse">
+          <thead>
+            <tr class="bg-red-100">
+              <th class="border p-3 text-left">Item</th>
+              <th class="border p-3 text-left">Quantity</th>
+              <th class="border p-3 text-left">Price (₹)</th>
+              <th class="border p-3 text-left">Total (₹)</th>
+            </tr>
+          </thead>
+          <tbody id="cartItems"></tbody>
+        </table>
+      </div>
+
+      <!-- Footer -->
+      <div class="text-center mt-8">
+        <p class="text-gray-700 mb-2">Thank you for your contribution to Hindu Mandir Puja.</p>
+        <p class="text-gray-700 mb-2">Your blessings and support are deeply appreciated.</p>
+        <p class="text-gray-500 text-sm">This is a computer-generated receipt and does not require a signature.</p>
+      </div>
+
+      <!-- Buttons -->
+      <div class="flex justify-center gap-4 mt-6">
+        <button onclick="window.print()" class="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700 transition font-semibold">Print Receipt</button>
+        <button onclick="exit()" class="bg-gray-600 text-white px-6 py-2 rounded-lg hover:bg-gray-700 transition font-semibold">Close</button>
+      </div>
+    </div>
+
+    <script>
+      // Fetch payment details using payment_id from localStorage
+      function getQueryParam(param) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(param);
+        }
+      const paymentId = getQueryParam("payment_id");
+
+      if (paymentId) {
+        fetch(`./get_receipt.php?payment_id=${paymentId}`)
+          .then(response => {
+            if (!response.ok) {
+              return response.json().then(err => {
+                throw new Error(err.message || `HTTP error: ${response.status}`);
+              });
+            }
+            return response.json();
+          })
+          .then(data => {
+            if (data.success) {
+              const payment = data.data;
+
+              // Populate receipt details
+              document.getElementById('receiptDate').innerText = new Date().toLocaleDateString();
+              document.getElementById('transactionId').innerText = payment.payment_id;
+              document.getElementById('eventName').innerText = payment.event_name;
+              document.getElementById('name').innerText = payment.name;
+              document.getElementById('phone').innerText = payment.phone;
+              document.getElementById('gotra').innerText = payment.gotra || 'Not provided';
+              document.getElementById('address').innerText = payment.address;
+              document.getElementById('paymentDate').innerText = new Date(payment.payment_date).toLocaleString();
+
+              // Ensure amount is a number before formatting
+              const amount = parseFloat(payment.amount);
+              document.getElementById('amount').innerText = isNaN(amount) ? 'N/A' : amount.toFixed(2);
+              
+              // Populate additional fields
+              const additionalFields = payment.additional_fields || {};
+              const additionalFieldsDisplay = document.getElementById('additionalFieldsDisplay');
+              if (payment.puja_for === 'child') {
+                additionalFieldsDisplay.innerHTML = `
+                  <p><strong>Father's Name:</strong> ${additionalFields.fatherName || 'N/A'}</p>
+                  <p><strong>Mother's Name:</strong> ${additionalFields.motherName || 'N/A'}</p>
+                  <p><strong>Child's Name:</strong> ${additionalFields.childName || 'N/A'}</p>
+                `;
+              } else if (payment.puja_for === 'couple') {
+                additionalFieldsDisplay.innerHTML = `
+                  <p><strong>Husband's Name:</strong> ${additionalFields.husbandName || 'N/A'}</p>
+                  <p><strong>Wife's Name:</strong> ${additionalFields.wifeName || 'N/A'}</p>
+                `;
+              } else if (payment.puja_for === 'family') {
+                additionalFieldsDisplay.innerHTML = `
+                  <p><strong>Father's Name:</strong> ${additionalFields.fatherName || 'N/A'}</p>
+                  <p><strong>Mother's Name:</strong> ${additionalFields.motherName || 'N/A'}</p>
+                  <p><strong>Husband's Name:</strong> ${additionalFields.husbandName || 'N/A'}</p>
+                  <p><strong>Wife's Name:</strong> ${additionalFields.wifeName || 'N/A'}</p>
+                  <p><strong>Child's Name:</strong> ${additionalFields.childName || 'N/A'}</p>
+                `;
+              } else {
+                additionalFieldsDisplay.innerHTML = '<p>No additional details provided.</p>';
+              }
+              
+              // Populate cart items
+              const cartItemsBody = document.getElementById('cartItems');
+              payment.cart_items.forEach(item => {
+                const price = parseFloat(item.price); // Ensure price is a number
+                const quantity = parseInt(item.quantity); // Ensure quantity is a number
+                const total = isNaN(price) || isNaN(quantity) ? 'N/A' : (price * quantity).toFixed(2);
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                  <td class="border p-3">${item.item_name}</td>
+                  <td class="border p-3">${quantity}</td>
+                  <td class="border p-3">${isNaN(price) ? 'N/A' : price.toFixed(2)}</td>
+                  <td class="border p-3">${total}</td>
+                `;
+                cartItemsBody.appendChild(row);
+              });
+
+              // Clear paymentId from localStorage to prevent reuse
+              localStorage.removeItem('paymentId');
+            } else {
+              alert(`Error: ${data.message || 'Failed to load receipt details.'}`);
+            }
+          })
+          .catch(error => {
+            console.error('Error fetching receipt:', error);
+            alert(`Failed to load receipt: ${error.message}. Please try again or contact support at 8009018678.`);
+          });
+      } else {
+        alert('No payment ID found in localStorage. Unable to generate receipt.');
+      }
+      
+      function exit(){
+          window.location.href='/index.html';
+      }
+    </script>
+  </body>
+</html>

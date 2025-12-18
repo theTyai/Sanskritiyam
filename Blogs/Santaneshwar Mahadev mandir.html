@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>संतानेश्वर महादेव मंदिर - काशी | संतान सुख की कामना का पावन स्थान</title>
+  <meta name="description" content="संतानेश्वर महादेव मंदिर, काशी - जहां नि:संतान दंपत्ति संतान सुख की प्राप्ति के लिए करते हैं रुद्राभिषेक। जानिए स्कंद पुराण व शिव पुराण में इसका महत्व।">
+  <meta property="og:title" content="संतानेश्वर महादेव मंदिर - संतान सुख की प्राप्ति का पावन स्थल">
+  <meta property="og:description" content="स्कंद महापुराण व शिव पुराण में वर्णित संतानेश्वर महादेव मंदिर, काशी में रुद्राभिषेक से पूर्ण होती है संतान की इच्छा।">
+  <meta property="og:image" content="https://yourwebsite.com/images/santaneshwar-mahadev.jpg">
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <style>
+    /* Floating Book Puja Button */
+    .floating-book-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 1000;
+      background: linear-gradient(135deg, #ff8800, #ff6600);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 15px 25px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(255, 136, 0, 0.4);
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      animation: pulse 2s infinite;
+    }
+
+    .floating-book-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 25px rgba(255, 136, 0, 0.6);
+      background: linear-gradient(135deg, #ff6600, #ff4400);
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 4px 20px rgba(255, 136, 0, 0.4); }
+      50% { box-shadow: 0 4px 30px rgba(255, 136, 0, 0.7); }
+      100% { box-shadow: 0 4px 20px rgba(255, 136, 0, 0.4); }
+    }
+
+    @media (max-width: 768px) {
+      .floating-book-btn {
+        bottom: 80px;
+        right: 15px;
+        padding: 12px 20px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+  <header class="bg-white shadow-md fixed w-full top-0 z-50">
+        <nav class="fixed w-full h-18 md:h-20 z-50 bg-white">
+          <div class="container mx-auto px-4 md:px-6 py-2 md:py-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2 sm:gap-3 md:gap-4">
+                <img
+                  src="../assets/img/Hindu Mandir Puja logo (2).png"
+                  alt="Om Logo"
+                  class="h-8 sm:h-10 md:h-12 lg:h-16 scale-125 sm:scale-150"
+                />
+                <div>
+                  <h1 class="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-orange-600 leading-tight">
+                    हिन्दू मंदिर पूजा
+                  </h1>
+                  <p class="text-[10px] sm:text-xs md:text-sm lg:text-base text-gray-600">
+                    आपका विश्वास & हमारी सेवा
+                  </p>
+                </div>
+              </div>
+  
+              <div class="hidden md:hidden lg:flex items-center space-x-8">
+                <a href="../index.html" class="text-gray-700 hover:text-orange-500 transition"
+                  >होम</a
+                >
+                <a
+                  href="../poojaBooking.html"
+                  class="text-gray-700 hover:text-orange-500 transition"
+                  >पूजाएं</a
+                >
+                <a
+                  href="../chadhawa.html"
+                  class="text-gray-700 hover:text-orange-500 transition"
+                  >प्रसाद</a
+                >
+                <a
+                  href="./blog1.html"
+                  class="text-gray-700 hover:text-orange-500 transition"
+                  >ब्लॉग्स</a
+                >
+                
+                <a href="./blog.html">
+                  <button
+                    class="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-6 py-2.5 rounded-full hover:shadow-lg transition"
+                  >
+                In English
+                  </button>
+                </a>
+                
+              </div>
+  
+              <div class="flex items-center gap-4 lg:hidden">
+                <a href="./blog.html">
+                  <button
+                    class="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-2 py-2 text-[10px] rounded-full hover:shadow-lg transition"
+                  >
+                    In English
+                  </button>
+                </a>
+                <button id="mobileMenuBtn" class="text-gray-700">
+                  <i class="fas fa-bars text-xl"></i>
+                </button>
+              </div>
+            </div>
+  
+            <!-- Mobile Menu -->
+            <div
+              id="mobileMenu"
+              class="hidden md:hidden absolute top-16 left-0 right-0 bg-white shadow-lg"
+            >
+              <div class="flex flex-col space-y-4 p-4">
+                <a href="../index.html" class="text-gray-700 hover:text-orange-500 transition"
+                  >होम</a
+                >
+                <a
+                  href="../poojaBooking.html"
+                  class="text-gray-700 hover:text-orange-500 transition"
+                  >पूजाएं</a
+                >
+                <a
+                  href="../chadhawa.html"
+                  class="text-gray-700 hover:text-orange-500 transition"
+                  >प्रसाद</a
+                >
+                <a
+                  href="./blog1.html"
+                  class="text-gray-700 hover:text-orange-500 transition"
+                  >ब्लॉग्स</a
+                >
+              </div>
+            </div>
+          </div>
+        </nav>
+        
+        <!-- Bottom Navigation Bar -->
+        <div
+          class="fixed bottom-0 left-0 w-full bg-white shadow-lg border-t border-orange-100 z-50 md:hidden"
+        >
+          <!-- Bottom Navigation -->
+          <div class="container mx-auto px-4 py-1">
+            <div class="flex items-center justify-between">
+              <a
+                href="../index.html"
+                class="flex flex-col items-center transition"
+              >
+                <i class="fas fa-home text-md"></i>
+                <span class="text-[10px] mt-0.5">होम</span>
+              </a>
+              <a
+                href="../poojaBooking.html"
+                class="flex flex-col items-center text-orange-600 hover:text-orange-500 transition"
+              >
+                <i class="fas fa-om text-md"></i>
+                <span class="text-[10px] active:text-orange-500 mt-0.5"
+                  >पूजाएं</span
+                >
+              </a>
+              <a
+                href="../chadhawa.html"
+                class="flex flex-col items-center text-gray-600 hover:text-orange-500 transition"
+              >
+                <i class="fas fa-gift text-md"></i>
+                <span class="text-[10px] active:text-orange-500 mt-0.5"
+                  >चढ़ावे</span
+                >
+              </a>
+              <a
+                href="./blog1.html"
+                class="flex flex-col items-center text-gray-600 hover:text-orange-500 transition"
+              >
+                <i class="fas fa-blog text-md"></i>
+                <span class="text-[10px] active:text-orange-500 mt-0.5"
+                  >ब्लॉग्स</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+  <!-- Floating Book Puja Button -->
+  <!-- FLOATING CTA BUTTON -->
+  <a href="https://hindumandirpuja.com/" class="fixed bottom-5 right-5 z-50 bg-gradient-to-r from-orange-500 to-orange-600 text-white px-5 py-3 rounded-full shadow-lg flex items-center gap-2 hover:scale-105 transition">
+    <i class="fas fa-om"></i> पूजा बुक करें
+  </a>
+  <main class="max-w-7xl mx-auto px-4 py-20 md:py-24">
+    <div class="flex flex-col lg:flex-row gap-8">
+      <div class="w-full lg:w-2/3">
+        <header class="mb-6">
+          <h1 class="text-3xl font-bold text-center text-purple-700">संतानेश्वर महादेव मंदिर, काशी</h1>
+          <p class="text-center text-sm text-gray-600 mt-2">संतान की प्राप्ति के लिए आस्था का अनमोल केंद्र</p>
+        </header>
+
+        <article class="space-y-4 text-lg leading-relaxed">
+          <p>
+            अगर आप संतान सुख की प्राप्ति के लिए भटक रहे हैं, तो काशी में स्थित <strong>संतानेश्वर महादेव मंदिर</strong> आपके लिए एक चमत्कारी स्थान हो सकता है। यह मंदिर न सिर्फ धार्मिक दृष्टि से, बल्कि भावनात्मक रूप से भी हज़ारों भक्तों की उम्मीदों का केंद्र है।
+          </p>
+          <p>
+            <strong>स्कंद महापुराण</strong> के काशी खंड में इस मंदिर का वर्णन मिलता है, और <strong>शिव पुराण</strong> में भी कहा गया है कि जो नि:संतान दंपत्ति इस स्थान पर <span class="text-purple-700 font-semibold">रुद्राभिषेक</span> करते हैं और <span class="text-purple-700 font-semibold">बिल्वपत्र</span> समर्पित करते हैं, उनकी मनोकामना अवश्य पूर्ण होती है।
+          </p>
+          <p>
+            यहाँ भगवान शिव का स्वरूप विशेष रूप से <em>"संतान देने वाले"</em> के रूप में पूजा जाता है। भक्तजन विशेष रूप से <strong>सोमवार</strong> को यहाँ आकर पूजा-अर्चना करते हैं। माता-पिता बनने की चाह लिए लोग यहाँ गहरे भाव से अरदास करते हैं।
+          </p>
+          <p class="font-semibold text-purple-700">
+            भगवान संतानेश्वर महादेव की कृपा आप पर सदैव बनी रहे। ॐ नमः शिवाय।
+          </p>
+        </article>
+      </div>
+
+      <!-- STICKY PUJA CARDS FOR DESKTOP -->
+    <aside class="w-full lg:w-1/3">
+      <div class="sticky top-32 space-y-6">
+
+        <!-- CARD 1 -->
+        <div class="bg-white shadow-md rounded-xl overflow-hidden border border-purple-200">
+          <img src="https://hindumandirpuja.com/assets/img/landing-page/landing%20page%20Mahamrityunjaya%20Mantra%20Chanting%20&%20Rudrabhishek.png" alt="मृत्युंजय" class="w-full h-50 object-cover">
+          <div class="p-4">
+            <div class="flex gap-2 mb-2">
+              <span class="bg-purple-100 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">#मंदिर</span>
+              <span class="bg-purple-100 text-purple-700 text-xs font-semibold px-2 py-1 rounded-full">#पूजा</span>
+            </div>
+            <h2 class="text-lg font-bold text-purple-800">मृत्युंजय महादेव, काशी</h2>
+            <p class="text-sm text-gray-700">अकाल मृत्यु से बचाव</p>
+            <a href="https://hindumandirpuja.com/" class="block text-center bg-purple-700 text-white py-2 rounded-md mt-3 font-semibold hover:bg-purple-800">🙏 पूजा बुक करें</a>
+          </div>
+        </div>
+
+        
+      </div>
+    </aside>
+
+
+    </div>
+  </main>
+
+  <script>
+    // Mobile menu functionality
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    let isMenuOpen = false;
+
+    mobileMenuBtn.addEventListener("click", () => {
+      isMenuOpen = !isMenuOpen;
+      mobileMenu.classList.toggle("hidden");
+      const menuIcon = mobileMenuBtn.querySelector("i");
+      menuIcon.classList.remove(isMenuOpen ? "fa-bars" : "fa-times");
+      menuIcon.classList.add(isMenuOpen ? "fa-times" : "fa-bars");
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target) && isMenuOpen) {
+        mobileMenu.classList.add("hidden");
+        const menuIcon = mobileMenuBtn.querySelector("i");
+        menuIcon.classList.remove("fa-times");
+        menuIcon.classList.add("fa-bars");
+        isMenuOpen = false;
+      }
+    });
+  </script>
+
+   <!-- फुटर -->
+    <footer class="bg-[#FEF7ED] text-black pt-16 pb-6">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <div class="flex justify-center items-center gap-2">
+                        <img src="../assets/img/Hindu Mandir Puja logo (2).png" alt="हिंदू मंदिर पूजा लोगो" class="h-16"/>
+                        <h2 class="text-xl font-bold">हिंदू मंदिर पूजा</h2>
+                    </div>
+                    <p class="text-gray-900">Hindu Mandir Puja is a devotional platform that connects you with temples, pandits, and pilgrimage sites in India.</p>
+                    <p class="text-gray-900">Made with 🙏 in India</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Hindu Mandir Puja</h3>
+                    <div class="space-y-2">
+                        <a href="../poojaBooking.html" class="block text-gray-900 hover:text-black transition">Pooja</a>
+                        <a href="../chadhawa.html" class="block text-gray-900 hover:text-black transition">chadhavas</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Legal</h3>
+                    <div class="space-y-2">
+                        <a href="../PrivacyPolicy.html" class="block text-gray-900 hover:text-black transition">Privacy Policy</a>
+                        <a href="../TermsandCondition.html" class="block text-gray-900 hover:text-black transition">Terms & Conditions</a>
+                        <a href="../ReturnPolicy.html" class="block text-gray-900 hover:text-black transition">Return & Refund Policy</a>
+                        <a href="../Shipingpolicy.html" class="block text-gray-900 hover:text-black transition">Shipping Policy</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Follow Us</h3>
+                    <div class="flex gap-4 mb-6">
+                        <a href="#" class="text-gray-900 hover:text-black transition"><i class="fab fa-youtube text-xl"></i></a>
+                        <a href="#" class="text-gray-900 hover:text-black transition"><i class="fab fa-meta text-xl"></i></a>
+                        <a href="#" class="text-gray-900 hover:text-black transition"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-900 hover:text-black transition"><i class="fab fa-x-twitter text-xl"></i></a>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Contact</h3>
+                    <div class="space-y-2 text-gray-900">
+                        <p>वाराणसी U.P  221001</p>
+                        <p>मोबाइल नंबर 8009018678</p>
+                        <p>📧 hindumandirpuja@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-6 text-center text-gray-900">
+                &copy; 2024 Hindu Mandir Puja Private Limited
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

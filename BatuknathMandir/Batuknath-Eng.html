@@ -1,0 +1,1891 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Batuk Bhairav  Puja</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "nsotq330nv");
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MQ2K25VN');</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '808518914545478');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=808518914545478&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  
+
+<script>
+  
+  async function sendEventToWebhook(eventName, customData = {}, userData = {}) {
+  const WEBHOOK_URL = "https://hook.eu2.make.com/w4q6m5jrjoy7dwh5g6qcaec8dw2jss8u"; // Your Webhook URL
+
+  const eventData = {
+    event_name: eventName,
+    event_time: Math.floor(Date.now() / 1000), // Current timestamp in seconds
+    event_source_url: window.location.href, // Current page URL
+    user_data: {
+      em: userData.email ? sha256(userData.email) : null, // SHA256 hashed email
+      ph: userData.phone ? sha256(userData.phone) : null, // SHA256 hashed phone
+      client_ip_address: userData.ip || null, // Optionally capture IP
+    },
+    custom_data: customData,
+  };
+
+  try {
+    const response = await fetch(WEBHOOK_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(eventData),
+    });
+
+    if (response.ok) {
+      console.log(`${eventName} event sent successfully`);
+    } else {
+      console.error(`Failed to send ${eventName} event`, response.statusText);
+    }
+  } catch (error) {
+    console.error(`Error sending ${eventName} event:`, error);
+  }
+}
+
+// SHA256 hash function
+function sha256(data) {
+  const encoder = new TextEncoder();
+  const dataBuffer = encoder.encode(data);
+
+  return crypto.subtle.digest("SHA-256", dataBuffer).then((hashBuffer) => {
+    return Array.from(new Uint8Array(hashBuffer))
+      .map((byte) => byte.toString(16).padStart(2, "0"))
+      .join("");
+  });
+}
+</script>
+
+<script>
+  function scrolltoPuja(eventName) {
+      dataLayer.push({
+          'event': 'select puja package',
+          'eventName': eventName
+      });
+      console.log('Event tracked:', eventName);
+      window.addEventListener("load", () => {
+  sendEventToWebhook("PageView", {}, { email: "user@example.com" });
+});
+
+  }
+  function AddToCart(eventName) {
+    const pujaCard = document.getElementById('package1');
+    const pujaName = pujaCard.getAttribute('data-pujatype');
+    const pujaPrice = pujaCard.getAttribute('data-price');
+    const pujaLocation = pujaCard.getAttribute('data-location');
+    const pujaId = pujaCard.getAttribute('data-id');
+      dataLayer.push({
+          'event': 'add_to_cart',
+          'add_to_cart': {
+            'id': pujaId,
+            'item_name': eventName,
+            'pujatype': pujaName,
+            'price': pujaPrice,
+            'location': pujaLocation,
+            'currency': 'INR'
+          }
+      });
+      console.log('Tracked puja selection:', {
+            item_name: eventName,
+            pujatype: pujaName,
+            price: pujaPrice,
+            location: pujaLocation,
+            currency: 'INR'
+        });  }
+
+        sendEventToWebhook(
+    "AddToCart",
+    {
+      value: 1500, // Product price in INR
+      currency: "INR", // Currency set to INR
+      content_ids: [pujaId], // Product ID
+      content_type: "product",
+    },
+    { email: "user@example.com" }
+  );
+
+  document.querySelector("#addToCartButton").addEventListener("click", (e) => {
+  const button = e.target;
+  const addToCartData = {
+    value: parseFloat(button.getAttribute("data-product-price")), // Single product price
+    currency: "INR",
+    content_ids: [pujaId],
+    content_category: button.getAttribute("data-product-category"),
+    content_name: button.getAttribute("data-product-name"),
+    contents: [
+      {
+        id: button.getAttribute("data-product-id"),
+        quantity: 1,
+        item_price: parseFloat(button.getAttribute("data-product-price")),
+      },
+    ],
+    user_email: "user@example.com", // User's email
+  };
+
+  trackAddToCart(addToCartData);
+});
+
+
+
+</script>
+  </head>
+  
+  <body class="bg-gray-50">
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQ2K25VN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <!-- Header Section -->
+    <header class="bg-white shadow-md fixed w-full top-0 z-50">
+      <nav class="fixed w-full h-18 md:h-20 z-50 bg-white">
+        <div class="container mx-auto px-4 md:px-6 py-2 md:py-4">
+          <div class="flex items-center justify-between">
+            <a href="../index.html">
+            <div class="flex items-center gap-2 sm:gap-3 md:gap-4">
+              <img
+                src="../assets/img/sanskritiyam.png"
+                alt="sanskritiyam logo"
+                 class="h-12 scale-145 md:h-14"
+              />
+              <div>
+                <h1 class="text-xl md:text-2xl font-bold text-orange-600">
+                  Sanskritiyam 
+                </h1>
+               
+              </div>
+            </div>
+
+            <div class="hidden md:hidden lg:flex items-center space-x-8">
+                    <a href="../index.html" class="text-gray-700 hover:text-orange-500 transition"
+                >Home</a
+              >
+              <a
+                href="../poojaBooking.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Pujas</a
+              >
+              <a
+                href="../Mala%20Jap.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Mala Jaap</a
+              >
+              <a
+                href="../chadhawa.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >chadhavas</a
+              >
+              <a
+                href="../Blogs/blog1.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Blogs</a
+              >
+              <a href="./Batuknath-Hin.html">
+                <button
+                  class="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-6 py-2.5 rounded-full hover:shadow-lg transition"
+                >
+                  In Hindi
+                </button>
+              </a>
+              
+            </div>
+
+            <div class="flex items-center gap-4 lg:hidden">
+              <a href="./Batuknath-Hin.html">
+                <button
+                  class="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-2 py-2 text-[10px] rounded-full hover:shadow-lg transition"
+                >
+                  In Hindi
+                </button>
+              </a>
+              <button id="mobileMenuBtn" class="text-gray-700" title="Toggle mobile menu" aria-label="Toggle mobile menu">
+                <i class="fas fa-bars text-xl"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile Menu -->
+          <div
+            id="mobileMenu"
+            class="hidden md:hidden absolute top-16 left-0 right-0 bg-white shadow-lg"
+          >
+            <div class="flex flex-col space-y-4 p-4">
+                    <a href="../index.html" class="text-gray-700 hover:text-orange-500 transition"
+                >Home</a
+              >
+              <a
+                href="../poojaBooking.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Pujas</a
+              >
+              <a
+                href="../Mala%20Jap.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Mala Jaap</a
+              >
+              <a
+                href="../chadhawa.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >chadhavas</a
+              >
+              <a
+                href="../Blogs/blog1.html"
+                class="text-gray-700 hover:text-orange-500 transition"
+                >Blogs</a
+              >
+            </div>
+          </div>
+        </div>
+      </nav>
+      <script>
+        // Mobile menu functionality
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        let isMenuOpen = false;
+
+        mobileMenuBtn.addEventListener("click", () => {
+          isMenuOpen = !isMenuOpen;
+
+          // Toggle menu visibility
+          mobileMenu.classList.toggle("hidden");
+
+          // Toggle icon between bars and times
+          const menuIcon = mobileMenuBtn.querySelector("i");
+          menuIcon.classList.remove(isMenuOpen ? "fa-bars" : "fa-times");
+          menuIcon.classList.add(isMenuOpen ? "fa-times" : "fa-bars");
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener("click", (e) => {
+          if (
+            !mobileMenuBtn.contains(e.target) &&
+            !mobileMenu.contains(e.target) &&
+            !isMenuOpen
+          ) {
+            mobileMenu.classList.add("hidden");
+            const menuIcon = mobileMenuBtn.querySelector("i");
+            menuIcon.classList.remove("fa-times");
+            menuIcon.classList.add("fa-bars");
+            isMenuOpen = false;
+          }
+        });
+      </script>
+      <!-- Bottom Navigation Bar with Scroll to Book Puja Button -->
+      <div
+        class="fixed bottom-0 left-0 w-full bg-white shadow-lg border-t border-orange-100 z-10"
+      >
+        <!-- Scroll to Book Puja Button -->
+      
+
+        <!-- Bottom Navigation Bar with Upcoming Puja Timer -->
+<div class="fixed bottom-0 left-0 w-full bg-white shadow-lg border-t border-orange-100 z-50">
+   
+
+      <!-- Bottom Navigation -->
+      <div class="container mx-auto px-4 py-1 md:hidden">
+        <div class="flex items-center justify-between">
+          <a
+            href="../index.html" 
+            class="flex flex-col items-center text-orange-500 transition"
+          >
+            <i class="fas fa-home text-md"></i>
+            <span class="text-[10px] mt-0.5">Home</span>
+          </a>
+            <a
+              href="../poojaBooking.html"
+              class="flex flex-col items-center text-orange-600 hover:text-orange-500 transition"
+            >
+             <img src="../assets/img/icons/om.png" class="w-6 h-6 text-cyan-500 " />
+              <span class="text-[10px] active:text-orange-500 mt-0.5"
+                >Pujas</span
+              >
+            </a>
+          <a
+            href="../chadhawa.html"
+            class="flex flex-col items-center text-orange-600 hover:text-orange-500 transition"
+          >
+            <i class="fas fa-gift text-md"></i>
+            <span class="text-[10px] active:text-orange-500 mt-0.5"
+              >Chadhavas</span
+            >
+          </a>
+          <a
+            href="../Mala%20Jap.html"
+            class="flex flex-col items-center text-gray-600 hover:text-orange-500 transition"
+          >
+            <img src="../assets/img/icons/rudraksh.png" class="w-8 h-8 text-cyan-500 animate-spin duration-[5s] drop-shadow-md" />
+
+            <span class="text-[10px] active:text-orange-500 mt-0.5">Mala Jaap</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+       </header>
+
+
+    <!-- Main Content -->
+    <div class="mt-20 container mx-auto px-4">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <!-- Image Section -->
+        <div class="rounded-lg overflow-hidden shadow-xl">
+          <img
+            src="../newimg/batukbhairav.webp"
+            alt="batukbhairav Mandir Image"
+            class="w-full h-auto object-cover"
+          />
+        </div>
+
+        <!-- Details Section -->
+        <div class="space-y-6">
+          <h1 
+            id="mandir-heading"
+            class="text-2xl md:text-4xl font-bold text-gray-800"
+          >
+           Shri Batuk Bhairav Aapda Haran Yagya & Maha Aarti  Invoke Protection Power & Divine Justice
+          </h1>
+         
+
+          <div class="flex items-center space-x-2 text-gray-700">
+            <img
+              src="https://img.icons8.com/material-outlined/24/000000/place-marker.png"
+              alt="Location Icon"
+            />
+            <strong>Location:</strong>
+            <span class="text-orange-600 text-[15px]"
+              >Shri Batuk Bhairav Mandir, Kashi</span
+            >
+          </div>
+
+          <div class="countdown bg-orange-100 p-4 rounded-lg">
+            <div class="flex items-center space-x-2">
+              <img
+                src="https://img.icons8.com/material-outlined/24/000000/calendar.png"
+                alt="Calendar Icon"
+              />
+              <span id="countdown-timer" class="text-orange-600 font-semibold"
+                >Calculating...</span
+              >
+            </div>
+          </div>
+
+          <p class="devotee-count text-green-600 font-medium">
+            200+ Devotees already booked this Puja
+          </p>
+          <button
+              onclick="scrollToSection(); scrolltoPuja('Mrityunjay Mahadev Mandir')"
+              class="bg-orange-500 text-center text-white px-16 py-3 rounded-lg hover:bg-orange-600 transition transform hover:scale-105 "
+            >
+              Select Puja Package
+            </button>
+            <script>
+              function scrollToSection() {
+                if (window.innerWidth <= 768) {
+                  document.getElementById('Puja-section').scrollIntoView({ behavior: 'smooth' });
+                } else {
+                  document.getElementById('participate-section').scrollIntoView({ behavior: 'smooth' });
+                }
+              }
+            </script>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mx-auto px-4 py-12">
+      <h2 class="text-2xl font-bold text-center mb-8 text-gray-800">
+        About Batuk Bhairav Puja
+      </h2>
+      <p id="mandir-description" class="text-gray-600">
+        Batuk Bhairav is the child form of Lord Shiva, innocent yet all-powerful. He appears as a small boy — playful to his devotees but terrifying to negativity.
+
+While Kaal Bhairav controls time and karma, Batuk Bhairav offers protection, success, health, and spiritual power with the purity of a child and the strength of Mahadev.
+
+ In Scriptures
+
+Shiva Purana calls him the fierce energy of Shiva, created to destroy ego and protect dharma.
+
+Tantra texts call him the undefeatable Rudra in child form — joyful, fearless, and full of divine grace.
+
+ He is easily pleased, but must be approached with faith and sincerity. He blesses swiftly and protects fiercely.
+      </p>
+    </div>
+    <!--Benefits of Mangala Gauri Puja-->
+    <div class="container mx-auto px-4 py-12">
+      <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">
+        Benefits of the Puja
+      </h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Left Column -->
+        <div class="space-y-6">
+          <div
+            class="bg-gradient-to-r from-orange-50 to-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1"
+          >
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center"
+              >
+                <i class="fas fa-heartbeat text-2xl text-orange-500"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-800">
+                Protection from Evil Forces
+              </h3>
+            </div>
+            <p class="text-gray-600 leading-relaxed">
+              Batuk Bhairav is the destroyer of black magic, ghost attacks, and evil eyes. Many people report feeling lighter, calmer, and mentally clearer just days after the puja.
+            </p>
+          </div>
+
+          <div
+            class="bg-gradient-to-r from-orange-50 to-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1"
+          >
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center"
+              >
+                <i class="fas fa-shield-alt text-2xl text-orange-500"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-800">
+                Legal and Property Matters
+              </h3>
+            </div>
+            <p class="text-gray-600 leading-relaxed">
+             He is often worshipped to win legal battles, court cases, and disputes related to land or inheritance.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="space-y-6">
+          <div
+            class="bg-gradient-to-r from-orange-50 to-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1"
+          >
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center"
+              >
+                <i class="fas fa-praying-hands text-2xl text-orange-500"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-800">
+                Career and Business Growth
+              </h3>
+            </div>
+            <p class="text-gray-600 leading-relaxed">
+            Batuk Bhairav, when worshipped with oil and mustard seeds, blesses the devotee with steady income, promotions, and business stability.
+            </p>
+          </div>
+
+          <div
+            class="bg-gradient-to-r from-orange-50 to-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1"
+          >
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center"
+              >
+                <i class="fas fa-dumbbell text-2xl text-orange-500"></i>
+              </div>
+              <h3 class="text-xl font-semibold text-gray-800">
+               Health and Healing
+              </h3>
+            </div>
+            <p class="text-gray-600 leading-relaxed">
+              Many come here after failing to get results from modern treatment. Batuk Bhairav's blessings are known to heal stubborn illnesses and remove disease energies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Puja Packages Section -->
+    <div id="participate-section" class="bg-white py-12 hidden md:block">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Package 1 -->
+          <div data-id="1" data-pujatype="Personal Sankalp Puja" data-price="851" data-location="Mrityunjay Mahadev Temple, Kashi" id="package1" class="bg-white rounded-xl shadow-lg p-6">
+            <div class="flex justify-between items-center mb-4">
+              <h3 class="text-2xl font-bold text-gray-800">
+                Personal Sankalp Puja
+              </h3>
+              <p class="text-xl font-semibold text-orange-600">₹851</p>
+            </div>
+            <hr class="border-t-2 border-orange-500 my-4" />
+            <ul class="space-y-3 mb-6 text-gray-600">
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >The priest will chant your name and gotra during the Sankalp 
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >Participate live via video call.</span
+                >
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >Receive a video of the puja, including your name Sankalp, on WhatsApp.</span
+                >
+              </li>
+            </ul>
+            <button
+              onclick="redirectToAddToCart('851','Personal Sankalp Puja','Individual);"
+              class="w-full bg-orange-500 mt-4 md:mt-8 lg:mt-40 text-white py-3 rounded-lg hover:bg-orange-600 transition flex items-center justify-center gap-2"
+            >
+              <i class="fas fa-pray"></i>
+              Participate Now
+            </button>
+            <h2
+              class="text-center text-gray-600 text-sm md:text-base lg:text-lg"
+            >
+              400+ Devotees already booked this Puja
+            </h2>
+          </div>
+
+          <!-- Package 2 -->
+          <div data-id="2" data-pujatype="Couple Sankalp Puja" data-price="1251" data-location="Mrityunjay Mahadev Temple, Kashi" id="package2" class="bg-white rounded-xl shadow-lg p-6">
+            <div class="flex justify-between items-center mb-4">
+              <h3 class="text-2xl font-bold text-gray-800">
+                Couple Sankalp Puja
+              </h3>
+              <p class="text-xl font-semibold text-orange-600">₹1251</p>
+            </div>
+            <hr class="border-t-2 border-orange-500 my-4" />
+            <ul class="space-y-3 mb-6 text-gray-600">
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >The priest will chant the names and gotras of you and your partner during the Sankalp.</span
+                >
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >Participate live via video call.</span
+                >
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >Receive a video of the puja, child names Sankalp, on WhatsApp.</span
+                >
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >Offerings of fruits, sweets, and dry fruits will be made, and prasad will be sent to your provided address.</span
+                >
+              </li>
+            </ul>
+            <button
+              onclick="redirectToAddToCart('1251','Couple Sankalp Puja','Couple');"
+              class="w-full bg-orange-500 mt-4 md:mt-8 lg:mt-16 text-white py-3 rounded-lg hover:bg-orange-600 transition flex items-center justify-center gap-2"
+            >
+              <i class="fas fa-pray"></i>
+              Participate Now
+            </button>
+            <h2
+              class="text-center text-gray-600 text-sm md:text-base lg:text-lg"
+            >
+              350+ Devotees already booked this Puja
+            </h2>
+          </div>
+
+          <!-- Package 3 -->
+          <div data-id="3" data-pujatype="Family Sankalp Puja" data-price="1551" data-location="Mrityunjay Mahadev Temple, Kashi" id="package3" class="bg-white rounded-xl shadow-lg p-6">
+            <div class="flex justify-between items-center mb-4">
+              <h3 class="text-2xl font-bold text-gray-800">Family Sankalp Puja</h3>
+              <p class="text-xl font-semibold text-orange-600">₹1551</p>
+            </div>
+            <hr class="border-t-2 border-orange-500 my-4" />
+            <ul class="space-y-3 mb-6 text-gray-600">
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >The priest will chant the names and gotras of your entire family during the Sankalp.
+
+</span
+                >
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >Participate live via video call.</span
+                >
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >Receive a video of the puja, including your family’s name Sankalp, on WhatsApp</span
+                >
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                <span class="text-sm md:text-base lg:text-lg"
+                  >Offerings of fruits, sweets, and dry fruits will be made, and prasad will be sent to your provided address.</span
+                >
+              </li>
+            </ul>
+            <button
+              onclick="redirectToAddToCart('1551','Family Sankalp Puja','Family');"
+              class="w-full bg-orange-500 mt-4 md:mt-8 lg:mt-12 text-white py-3 rounded-lg hover:bg-orange-600 transition flex items-center justify-center gap-2"
+            >
+              <i class="fas fa-pray"></i>
+              Participate Now
+            </button>
+            <h2
+              class="text-center text-gray-600 text-sm md:text-base lg:text-lg"
+            >
+              250+ Devotees already booked this Puja
+            </h2>
+          </div>
+        </div>
+      </div>
+    </div>
+    <style>
+      @media (max-width: 768px) {
+        #participate-section .grid {
+          display: flex;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+        }
+        #participate-section .grid > div {
+          flex: 0 0 80%;
+          scroll-snap-align: start;
+          margin-right: 1rem;
+        }
+      }
+    </style>
+
+    <!-- Mobile Puja Packages Section -->
+    <div id="Puja-section" class="md:hidden block pt-12">
+      <div class="container mx-auto px-4">
+        <!-- Package Tabs -->
+        <div class="grid grid-cols-3 gap-2 mb-4">
+          <!-- Tab 1 -->
+          <div data-id="1" data-pujatype="Personal Sankalp Puja" data-price="851" data-location="Mrityunjay Mahadev Temple, Kashi" class="relative puja-tab active" data-puja="personal-sankalp">
+            <h4 class="text-center text-[10px] font-bold text-gray-600">
+              Personal Sankalp Puja
+            </h4>
+            <div
+              class="bg-gradient-to-r from-orange-50 to-white rounded-lg p-2 h-[85px] flex items-center justify-center"
+            >
+              <img
+               src="../assets/img/icons/Sankalp puja2.png"
+                alt="Personal Sankalp Puja"
+                class="w-full h-[80%] mb-4 object-contain"
+              />
+              <span
+                class="absolute bottom-1 text-[14px] font-bold text-[#F68D1C]"
+                >₹851</span
+              >
+            </div>
+          </div>
+
+          <!-- Tab 2 -->
+          <div data-id="2" data-pujatype="Couple Sankalp Puja" data-price="1251" data-location="Mrityunjay Mahadev Temple, Kashi" class="relative puja-tab" data-puja="couple-sankalp">
+            <h4 class="text-center text-[10px] font-bold text-gray-600">
+              Couple Sankalp Pooja
+            </h4>
+            <div
+              class="bg-gradient-to-r from-orange-50 to-white rounded-lg p-2 h-[85px] flex items-center justify-center"
+            >
+              <img
+                src="../assets/img/icons/indiancouple2.png"
+                alt="Couple Sankalp Puja"
+                class="w-full h-[80%] mb-4 rounded-full object-contain"
+              />
+              <span
+                class="absolute bottom-1 text-[14px] font-bold text-[#3564E2]"
+                >₹1251</span
+              >
+            </div>
+          </div>
+
+          <!-- Tab 3 -->
+          <div data-id="3" data-pujatype="Family Sankalp Puja" data-price="1551" data-location="Mrityunjay Mahadev Temple, Kashi" class="relative puja-tab" data-puja="family-sankalp">
+            <h4 class="text-center text-[10px] font-bold text-gray-600">
+  Family Sankalp Pooja          </h4>
+            <div
+              class="bg-gradient-to-r from-orange-50 to-white rounded-lg p-2 h-[85px] flex items-center justify-center"
+            >
+              <img
+               src="../assets/img/icons/indianfamily2.png"
+                alt="Family Sankalp Puja"
+                class="w-full h-[80%] mb-4 rounded-full object-contain"
+              />
+              <span
+                class="absolute bottom-1 text-[14px] font-bold text-[#FF3201]"
+                >₹1551</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Details with Swiper -->
+        <div class="border border-[#430ABD] rounded-lg pb-3">
+          <div class="puja-slider overflow-hidden">
+            <div class="puja-slider-wrapper flex transition-transform duration-300">
+              <!-- Personal Sankalp Puja Details -->
+              <div data-id="1" data-pujatype="Personal Sankalp Puja" data-price="851" data-location="Mrityunjay Mahadev Temple, Kashi" id="personal-sankalp-details" class="puja-details w-full flex-shrink-0">
+                <div
+                  class="rounded-t-lg bg-gradient-to-b from-[#F7F3FE] to-white py-3"
+                >
+                  <div class="text-center px-3 mt-2">
+                    <h3 class="text-[18px] font-semibold text-[#430ABD] mb-[2px]">
+                    Personal Sankalp Puja
+                    </h3>
+                    <span class="text-[16px] font-semibold text-[#1A1A1A]"
+                      ></span
+                    >
+                  </div>
+                </div>
+
+                <hr class="mx-3" />
+
+                <div class="px-4">
+                  <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >The priest will chant your name and gotra during the Sankalp</span
+                      >
+                    </div>
+                  <div class="space-y-4 mt-4">
+                    <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >Participate live via video call.</span
+                      >
+                    </div>
+
+                    <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >Receive a video of the puja, including your name Sankalp, on WhatsApp.</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <hr class="mx-4 mt-3" />
+
+                <div class="px-4 pt-3">
+                  <button
+                    onclick="redirectToAddToCart('851','Personal Sankalp Puja','Individual');"
+                    class="w-full h-11 bg-orange-500 rounded-lg flex items-center justify-center"
+                  >
+                    <span class="text-white text-sm font-bold pr-2"
+                      >PARTICIPATE</span
+                    >
+                  </button>
+                </div>
+              </div>
+
+              <!-- Couple Sankalp Puja Details -->
+              <div data-id="2" data-pujatype="Couple Sankalp Puja" data-price="1251" data-location="Mrityunjay Mahadev Temple, Kashi" id="couple-sankalp-details" class="puja-details w-full flex-shrink-0">
+                <div
+                  class="rounded-t-lg bg-gradient-to-b from-[#F7F3FE] to-white py-3"
+                >
+                  <div class="text-center px-3 mt-2">
+                    <h3 class="text-[18px] font-semibold text-[#430ABD] mb-[2px]">
+Couple Sankalp Puja                    </h3>
+                    <span class="text-[16px] font-semibold text-[#1A1A1A]"
+                      ></span
+                    >
+                  </div>
+                </div>
+
+                <hr class="mx-3" />
+
+                <div class="px-4">
+                  <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >The priest will chant the names and gotras of you and your partner during the Sankalp</span
+                      >
+                    </div>
+                  <div class="space-y-4 mt-4">
+                    <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >Participate live via video call.</span
+                      >
+                    </div>
+
+                    <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >Receive a video of the puja, including both names Sankalp, on WhatsApp.</span
+                      >
+                    </div>
+
+                    <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >Offerings of fruits, sweets, and dry fruits will be made, and prasad will be sent to your provided address.</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <hr class="mx-4 mt-3" />
+
+                <div class="px-4 pt-3">
+                  <button
+                    onclick="redirectToAddToCart('1251','Couple Sankalp Puja','Couple');"
+                    class="w-full h-11 bg-orange-500 rounded-lg flex items-center justify-center"
+                  >
+                    <span class="text-white text-sm font-bold pr-2"
+                      >PARTICIPATE</span
+                    >
+                  </button>
+                </div>
+              </div>
+
+              <!-- Family Sankalp Puja Details -->
+              <div data-id="3" data-pujatype="Family Sankalp Puja" data-price="1551" data-location="Mrityunjay Mahadev Temple, Kashi" id="family-sankalp-details" class="puja-details w-full flex-shrink-0">
+                <div
+                  class="rounded-t-lg bg-gradient-to-b from-[#F7F3FE] to-white py-3"
+                >
+                  <div class="text-center px-3 mt-2">
+                    <h3 class="text-[18px] font-semibold text-[#430ABD] mb-[2px]">
+                      Family Sankalp Puja
+                    </h3>
+                    <span class="text-[16px] font-semibold text-[#1A1A1A]"
+                      ></span
+                    >
+                  </div>
+                </div>
+
+                <hr class="mx-3" />
+
+                <div class="px-4">
+                  <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >The priest will chant the names and gotras of your entire family during the Sankalp.
+
+</span
+                      >
+                    </div>
+
+                  <div class="space-y-4 mt-4">
+                    <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >Participate live via video call.</span
+                      >
+                    </div>
+
+                    <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >Receive a video of the puja, including your family's name Sankalp, on WhatsApp.</span
+                      >
+                    </div>
+
+                    <div class="flex items-start gap-2">
+                      <img
+                        src="https://srm-cdn.a4b.io/yoda/1694187192682.webp"
+                        width="24"
+                        height="24"
+                        alt="check"
+                      />
+                      <span
+                        >Offerings of fruits, sweets, and dry fruits will be made, and prasad will be sent to your provided address.</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <hr class="mx-4 mt-3" />
+
+                <div class="px-4 pt-3">
+                  <button
+                    onclick="redirectToAddToCart('1551','Family Sankalp Puja','Family');"
+                    class="w-full h-11 bg-orange-500 rounded-lg flex items-center justify-center"
+                  >
+                    <span class="text-white text-sm font-bold pr-2"
+                      >PARTICIPATE</span
+                    >
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Slider Pagination Dots -->
+          <div class="slider-pagination flex justify-center gap-2 mt-4">
+            <span class="pagination-dot active" data-index="0"></span>
+            <span class="pagination-dot" data-index="1"></span>
+            <span class="pagination-dot" data-index="2"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <style>
+.puja-slider-wrapper {
+  display: flex;
+  will-change: transform;
+}
+
+.puja-details {
+  flex: 0 0 100%;
+}
+
+.puja-tab {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+}
+
+.puja-tab.active div {
+  border: 2px solid #430ABD;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.pagination-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #D1D5DB;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.pagination-dot.active {
+  width: 24px;
+  background: #430ABD;
+  border-radius: 4px;
+}
+    </style>
+
+    <script>
+   document.addEventListener("DOMContentLoaded", function () {
+  const pujaTabs = document.querySelectorAll(".puja-tab");
+  const sliderWrapper = document.querySelector(".puja-slider-wrapper");
+  const paginationDots = document.querySelectorAll(".pagination-dot");
+  const slider = document.querySelector(".puja-slider");
+  let currentIndex = 0;
+  const slideCount = pujaTabs.length;
+
+  let startX = 0;
+  let currentX = 0;
+  let isDragging = false;
+  let animationFrame;
+
+  function setSliderTransition(enable) {
+    sliderWrapper.style.transition = enable 
+      ? "transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1)" 
+      : "none";
+  }
+
+  function updateSlider(index, smooth = true) {
+    currentIndex = Math.max(0, Math.min(index, slideCount - 1));
+    setSliderTransition(smooth);
+    sliderWrapper.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+    pujaTabs.forEach((tab, i) => tab.classList.toggle("active", i === currentIndex));
+    paginationDots.forEach((dot, i) => dot.classList.toggle("active", i === currentIndex));
+  }
+
+  function onDragMove() {
+    const diff = currentX - startX;
+    const percent = (diff / slider.offsetWidth) * 100;
+    sliderWrapper.style.transform = `translateX(calc(-${currentIndex * 100}% + ${percent}%))`;
+    if (isDragging) {
+      animationFrame = requestAnimationFrame(onDragMove);
+    }
+  }
+
+  pujaTabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => updateSlider(index));
+  });
+
+  paginationDots.forEach((dot, index) => {
+    dot.addEventListener("click", () => updateSlider(index));
+  });
+
+  slider.addEventListener("touchstart", (e) => {
+    startX = e.touches[0].clientX;
+    currentX = startX;
+    isDragging = true;
+    cancelAnimationFrame(animationFrame);
+    setSliderTransition(false);
+    animationFrame = requestAnimationFrame(onDragMove);
+  }, { passive: true });
+
+  slider.addEventListener("touchmove", (e) => {
+    currentX = e.touches[0].clientX;
+  }, { passive: true });
+
+  slider.addEventListener("touchend", () => {
+    isDragging = false;
+    cancelAnimationFrame(animationFrame);
+    const diff = currentX - startX;
+    const threshold = slider.offsetWidth * 0.2;
+    if (Math.abs(diff) > threshold) {
+      if (diff < 0 && currentIndex < slideCount - 1) {
+        updateSlider(currentIndex + 1);
+      } else if (diff > 0 && currentIndex > 0) {
+        updateSlider(currentIndex - 1);
+      } else {
+        updateSlider(currentIndex);
+      }
+    } else {
+      updateSlider(currentIndex);
+    }
+  }, { passive: true });
+
+  slider.addEventListener("touchcancel", () => {
+    isDragging = false;
+    cancelAnimationFrame(animationFrame);
+    updateSlider(currentIndex);
+  });
+
+  updateSlider(0, false);
+});
+
+    </script>
+
+
+
+
+
+    <!-- About Section -->
+    <div id="about" class="bg-white py-6">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div class="order-2 md:order-1">
+            <img
+            src="../images/indian-family2.jpg"
+              alt="Traditional Vedic Puja Ceremony"
+              class="rounded-lg shadow-lg w-full h-auto"
+            />
+          </div>
+          <div class="order-1 md:order-2">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">
+              Understanding Puja in Vedic Tradition
+            </h2>
+            <p class="text-gray-600 leading-relaxed">
+In the Vedic and Tantric traditions, Batuk Bhairav Puja is more than ritual — it’s a powerful spiritual technology to invoke divine protection, remove negativity, and attract success.
+
+Worshipping Batuk Bhairav, the child form of Shiva, combines Vedic purity with Tantric strength. His puja involves:
+            </p>
+            <ul class="mt-4 space-y-3 text-gray-600">
+              <li class="flex items-center gap-2">
+                <i class="fas fa-om text-orange-500 text-xs"></i>
+                <span
+                  >Puja involves the offering of devotion (bhakti) through
+                  mantras, flowers, incense, and other sacred items</span
+                >
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-om text-orange-500 text-xs"></i>
+                <span
+                  >It is described in the Upanishads as a means to purify one's
+                  mind and attain spiritual elevation</span
+                >
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-om text-orange-500 text-xs"></i>
+                <span
+                  >In Vedic belief, when done with devotion and purity, Batuk Bhairav Puja dissolves unseen obstacles and empowers the soul.
+
+</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Temple Information -->
+    <div id="about" class="bg-gray-50 py-12">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-8">
+          <div class="w-full md:w-1/2">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">
+              Temple Information
+            </h2>
+            <p class="text-gray-600 leading-relaxed">
+              In the sacred city of Kashi, where death is said to bring liberation and the Ganga cleanses all karma, there exists a temple feared by evil, loved by saints, and revered by seekers of true power — Batuk Bhairav Mandir. This is not just another temple. This is where divinity wears a fierce face, where prayers are answered swiftly, and where darkness flees in the presence of light.
+
+If you’ve felt stuck in life, surrounded by negativity, blocked in career, business, or personal relationships, Batuk Bhairav is the fierce form of Lord Shiva you’ve been looking for.
+
+Let’s take you on a soul-stirring journey into the power, mystery, and miracles of Batuk Bhairav Mandir in Kashi — and how performing a Batuk Bhairav Puja online can bring the same divine blessings directly to your home.
+            </p>
+            <div class="mt-6 flex items-center gap-4">
+              <div class="flex items-center gap-2">
+                <i class="fas fa-map-marker-alt text-orange-500"></i>
+                <span class="text-gray-600">Kashi, Varanasi</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i class="fas fa-clock text-orange-500"></i>
+                <span class="text-gray-600">Open 24/7</span>
+              </div>
+            </div>
+          </div>
+          <div class="w-full md:w-1/2">
+            <div class="rounded-2xl overflow-hidden shadow-xl">
+              <img
+                src="https://optimatravels.com/images/varanasi-images/mrityunjaya-mahadev-temple-head.jpg"
+                alt="Mahamrityunjaya Mahadev Temple"
+                class="w-full h-[400px] object-cover hover:scale-105 transition duration-300"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- How it Works -->
+    <section
+      class="py-5 md:py-5 bg-white opacity-0 transition-opacity duration-700"
+      id="pujaProcessSection"
+    >
+      <div class="container mx-auto px-4 md:px-6">
+        <div class="flex items-center justify-center gap-4 md:gap-6 mb-12">
+          <img
+            src="https://cdn-icons-png.freepik.com/512/17729/17729027.png"
+            alt="Swastik"
+            class="h-8 md:h-12"
+          />
+          <h2
+            class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-orange-600"
+          >
+            Puja Process
+          </h2>
+          <img
+            src="https://cdn-icons-png.freepik.com/512/17729/17729027.png"
+            alt="Swastik"
+            class="h-8 md:h-12"
+          />
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 relative">
+          <!-- Progress Line (visible only on desktop) -->
+          <div
+            class="hidden md:block absolute top-8 left-1/2 transform -translate-x-1/2 w-3/4 h-1 bg-gray-200"
+          >
+            <div
+              id="progressLine"
+              class="h-full bg-orange-500 w-0 transition-all duration-1000"
+            ></div>
+          </div>
+
+          <!-- Mobile Progress Line (between rows) -->
+          <div
+            class="block md:hidden absolute top-1/2 left-1/4 right-1/4 h-1 bg-gray-200"
+          >
+            <div
+              id="mobileProgressLine"
+              class="h-full bg-orange-500 w-0 transition-all duration-1000"
+            ></div>
+          </div>
+
+          <div class="text-center relative">
+            <div
+              class="process-icon-container relative z-10 bg-white p-2 rounded-full inline-block"
+            >
+              <img
+                src="../assets/img/landing-page/icon1.png"
+                alt="Select Package"
+                class="h-16 mx-auto mb-4 process-icon transition-all duration-500"
+              />
+            </div>
+            <p class="text-gray-700 text-sm md:text-base">
+              Select from<br />Packages
+            </p>
+          </div>
+          <div class="text-center relative">
+            <div
+              class="process-icon-container relative z-10 bg-white p-2 rounded-full inline-block"
+            >
+              <img
+                src="../assets/img/landing-page/icon2.png"
+                alt="Enter Details"
+                class="h-16 mx-auto mb-4 process-icon transition-all duration-500"
+              />
+            </div>
+            <p class="text-gray-700 text-sm md:text-base">
+              Enter Name and<br />Gotra
+            </p>
+          </div>
+          <div class="text-center relative">
+            <div
+              class="process-icon-container relative z-10 bg-white p-2 rounded-full inline-block"
+            >
+              <img
+                src="../assets/img/landing-page/icon3.png"
+                alt="Watch Sankalp"
+                class="h-16 mx-auto mb-4 process-icon transition-all duration-500"
+              />
+            </div>
+            <p class="text-gray-700 text-sm md:text-base">
+              Watch Your Sankalp on<br />Sanskritiyam Platforms
+            </p>
+          </div>
+          <div class="text-center relative">
+            <div
+              class="process-icon-container relative z-10 bg-white p-2 rounded-full inline-block"
+            >
+              <img
+                src="../assets/img/landing-page/icon4.png"
+                alt="Receive Prasad"
+                class="h-16 mx-auto mb-4 process-icon transition-all duration-500"
+              />
+            </div>
+            <p class="text-gray-700 text-sm md:text-base">
+              Puja Video and Prashad<br />Delivery
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- FAQ Section -->
+    <section class="bg-gray-50 py-12">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
+          Frequently Asked Questions
+        </h2>
+        <div class="max-w-3xl mx-auto space-y-6">
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <button
+              class="w-full px-6 py-4 text-left font-semibold text-gray-800 hover:bg-gray-50 transition"
+            >
+              How to book a puja service?
+            </button>
+            <div class="px-6 py-4 bg-gray-50 text-gray-600">
+              Easily book a puja by visiting our website. Simply fill in your
+              name and Gotra, make the payment, and the puja service will be
+              booked.
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <button
+              class="w-full px-6 py-4 text-left font-semibold text-gray-800 hover:bg-gray-50 transition"
+            >
+              What if I don't know my Gotra?
+            </button>
+            <div class="px-6 py-4 bg-gray-50 text-gray-600">
+              If you don't know your Gotra, please enter "Kashyap" as your Gotra
+              while booking the puja.
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <button
+              class="w-full px-6 py-4 text-left font-semibold text-gray-800 hover:bg-gray-50 transition"
+            >
+              How to make a payment?
+            </button>
+            <div class="px-6 py-4 bg-gray-50 text-gray-600">
+              Making a payment is very simple. You can easily pay online through
+              the secure payment options available on our website. Use options
+              like Debit card, Credit card, or UPI as per your convenience, and
+              book the puja service instantly.
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <button
+              class="w-full px-6 py-4 text-left font-semibold text-gray-800 hover:bg-gray-50 transition"
+            >
+              How will I know the puja has been performed in my name?
+            </button>
+            <div class="px-6 py-4 bg-gray-50 text-gray-600">
+              Yes, you will be able to watch the puja through a video call, and
+              after the puja is completed, a video of the puja will be sent to
+              you on WhatsApp, along with the prasad delivered to your provided
+              address.
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <button
+              class="w-full px-6 py-4 text-left font-semibold text-gray-800 hover:bg-gray-50 transition"
+            >
+              Will I receive a video of the puja?
+            </button>
+            <div class="px-6 py-4 bg-gray-50 text-gray-600">
+              Yes, once the puja is completed, a video of the puja will be
+              shared with you on WhatsApp.
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <button
+              class="w-full px-6 py-4 text-left font-semibold text-gray-800 hover:bg-gray-50 transition"
+            >
+              What do I need to prepare for the puja?
+            </button>
+            <div class="px-6 py-4 bg-gray-50 text-gray-600">
+              No special preparation is needed for the puja; the priest will
+              guide you through all the rituals.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Devotee Corner -->
+    <section class="py-16 bg-gradient-to-b from-orange-50 to-white">
+      <div class="container mx-auto px-4 md:px-6">
+        <div class="flex items-center justify-center gap-4 mb-8 md:mb-12">
+          <img
+            src="../assets/img/lotus.png"
+            alt="Devotees Icon"
+            class="h-6 sm:h-8 md:h-12"
+          />
+          <h2
+            class="text-2xl sm:text-3xl md:text-4xl font-bold text-orange-600"
+          >
+            Happy Devotees Corner
+          </h2>
+          <img
+            src="../assets/img/lotus.png"
+            alt="Right Icon"
+            class="h-6 sm:h-8 md:h-12"
+          />
+        </div>
+
+        <div class="relative overflow-hidden">
+          <div
+            class="testimonial-slider flex flex-nowrap p-2 sm:p-4 animate-scroll"
+          >
+            <!-- Testimonial Card 1 -->
+            <div
+              class="bg-white rounded-xl shadow-lg p-4 sm:p-6 min-w-[280px] sm:min-w-[300px] md:min-w-[350px] mx-2 sm:mx-4"
+            >
+              <div class="mb-4 sm:mb-6">
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-800 mb-2 sm:mb-3"
+                >
+                  Mahamrityunjaya Yantra
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600">
+                  My father's health was deteriorating until we placed the Hindu
+                  Mandir Puja Mahamrityunjaya Yantra near his bed, which helped
+                  stabilize his condition.
+                </p>
+              </div>
+              <div class="flex items-center gap-3 sm:gap-4">
+                <img
+                  src="../assets/img/testimonials/testimonials-1.jpg"
+                  alt="Nisha Kothari"
+                  class="w-10 h-10 sm:w-12 sm:h-12 rounded-full"
+                />
+                <div>
+                  <div class="text-orange-500 text-sm sm:text-base">
+                    ⭐⭐⭐⭐⭐
+                  </div>
+                  <p class="font-medium text-gray-800 text-sm sm:text-base">
+                    Nisha Kothari
+                  </p>
+                  <p class="text-xs sm:text-sm text-gray-500">Via @ WhatsApp</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial Card 2 -->
+            <div
+              class="bg-white rounded-xl shadow-lg p-4 sm:p-6 min-w-[280px] sm:min-w-[300px] md:min-w-[350px] mx-2 sm:mx-4"
+            >
+              <div class="mb-4 sm:mb-6">
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-800 mb-2 sm:mb-3"
+                >
+                  Prasad Delivery
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600">
+                  The prasad delivery service is amazing. I received the sacred
+                  prasad from Kashi Vishwanath temple within 3 days. Very
+                  satisfied with the service.
+                </p>
+              </div>
+              <div class="flex items-center gap-3 sm:gap-4">
+                <img
+                  src="../assets/img/testimonials/testimonials-2.jpg"
+                  alt="Rajesh Kumar"
+                  class="w-10 h-10 sm:w-12 sm:h-12 rounded-full"
+                />
+                <div>
+                  <div class="text-orange-500 text-sm sm:text-base">
+                    ⭐⭐⭐⭐⭐
+                  </div>
+                  <p class="font-medium text-gray-800 text-sm sm:text-base">
+                    Rajesh Kumar
+                  </p>
+                  <p class="text-xs sm:text-sm text-gray-500">Via @ Google</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial Card 3 -->
+            <div
+              class="bg-white rounded-xl shadow-lg p-4 sm:p-6 min-w-[280px] sm:min-w-[300px] md:min-w-[350px] mx-2 sm:mx-4"
+            >
+              <div class="mb-4 sm:mb-6">
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-800 mb-2 sm:mb-3"
+                >
+                  Online Puja
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600">
+                  Being away from India, the online puja service helped me stay
+                  connected with our traditions. The live streaming was crystal
+                  clear.
+                </p>
+              </div>
+              <div class="flex items-center gap-3 sm:gap-4">
+                <img
+                  src="../assets/img/testimonials/testimonials-3.jpg"
+                  alt="Priya Sharma"
+                  class="w-10 h-10 sm:w-12 sm:h-12 rounded-full"
+                />
+                <div>
+                  <div class="text-orange-500 text-sm sm:text-base">
+                    ⭐⭐⭐⭐⭐
+                  </div>
+                  <p class="font-medium text-gray-800 text-sm sm:text-base">
+                    Priya Sharma
+                  </p>
+                  <p class="text-xs sm:text-sm text-gray-500">Via @ Facebook</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Duplicate cards for continuous scroll -->
+            <div
+              class="bg-white rounded-xl shadow-lg p-4 sm:p-6 min-w-[280px] sm:min-w-[300px] md:min-w-[350px] mx-2 sm:mx-4"
+            >
+              <div class="mb-4 sm:mb-6">
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-800 mb-2 sm:mb-3"
+                >
+                  Mahamrityunjaya Yantra
+                </h3>
+                <p class="text-sm sm:text-base text-gray-600">
+                  My father's health was deteriorating until we placed the Hindu
+                  Mandir Puja Mahamrityunjaya Yantra near his bed, which helped
+                  stabilize his condition.
+                </p>
+              </div>
+              <div class="flex items-center gap-3 sm:gap-4">
+                <img
+                  src="../assets/img/testimonials/testimonials-1.jpg"
+                  alt="Nisha Kothari"
+                  class="w-10 h-10 sm:w-12 sm:h-12 rounded-full"
+                />
+                <div>
+                  <div class="text-orange-500 text-sm sm:text-base">
+                    ⭐⭐⭐⭐⭐
+                  </div>
+                  <p class="font-medium text-gray-800 text-sm sm:text-base">
+                    Nisha Kothari
+                  </p>
+                  <p class="text-xs sm:text-sm text-gray-500">Via @ WhatsApp</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <style>
+          @keyframes scroll {
+            0% {
+              transform: translateX(0);
+            }
+            100% {
+              transform: translateX(-50%);
+            }
+          }
+
+          .animate-scroll {
+            animation: scroll 30s linear infinite;
+          }
+
+          @media (max-width: 640px) {
+            .animate-scroll {
+              animation-duration: 20s;
+            }
+          }
+        </style>
+      </div>
+    </section>
+<!-- Footer -->
+    <footer class="bg-[#FEF7ED] text-black pt-16 pb-6">
+      <div class="container mx-auto px-4 md:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="space-y-4">
+            
+            <p class=" text-gray-900">
+             <strong class="text-orange-600">Sanskritiyam </strong>  is a sacred platform devoted to reconnecting devotee with Bharat’s spiritual roots.
+We help you easily connect with Temples, Trusted Pandits, and Holy Tirth Kshetras for authentic online and offline puja services.
+Bringing tradition to your fingertips  with Shraddha, Seva, and Sanskriti.
+
+            </p>
+            <p class="text-gray-900">Made with 🙏 in Bharat</p>
+          </div>
+
+          <div>
+            <h3 class="text-orange-600 font-bold mb-4">Our Services</h3>
+            <div class="space-y-2">
+              <a
+                href="./poojaBooking.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Pooja</a
+              >
+              <a
+                href="./chadhawa.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Chadhawa</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-orange-600 font-bold mb-4">Legal</h3>
+            <div class="space-y-2">
+              <a
+                href="./PrivacyPolicy.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Privacy Policy</a
+              >
+              <a
+                href="./TermsandCondition.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Terms and Conditions</a
+              >
+              <a
+                href="./ReturnPolicy.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Return and Refund Policy</a
+              >
+              <a
+                href="./Shipingpolicy.html"
+                class="block text-gray-900 hover:text-black transition"
+                >Shipping Policy</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-orange-600 font-bold mb-4">Follow us on</h3>
+            <div class="flex gap-4 mb-6">
+              <a
+                href="https://www.youtube.com/@hindumandirpuja"
+                class="text-gray-900 hover:text-black transition"
+                ><i class="fab fa-youtube text-xl"></i
+              ></a>
+              <a
+                href="https://m.facebook.com/p/Hindumandirpuja-61560055623213/"
+                class="text-gray-900 hover:text-black transition"
+                ><i class="fab fa-meta text-xl"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/hindumandirpuja/?hl=en"
+                class="text-gray-900 hover:text-black transition"
+                ><i class="fab fa-instagram text-xl"></i
+              ></a>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Contact</h3>
+            <div class="space-y-2 text-gray-900">
+              <p>Varanasi U.P  221001</p>
+              <p>Mobile number 8009018678</p>
+              <p>📧sanskritiyamofficial@gmail.com</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-800 mt-12 pt-6 text-center text-gray-900"
+        >
+          &copy; 2025 Hindu Mandir Puja Pvt Ltd.
+        </div>
+      </div>
+    </footer>
+
+    <!--Popup-->
+    <div
+      id="popup"
+      class="fixed bottom-10 left-4 right-4 md:bottom-10 md:left-auto md:right-4 bg-white rounded-lg shadow-xl border border-gray-100 p-4 md:w-[320px] animate-slide-up"
+    >
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="shrink-0 bg-orange-50 rounded-full p-2">
+            <i class="fas fa-bell text-orange-500 text-lg"></i>
+          </div>
+          <div>
+            <p class="text-sm text-gray-600">
+              <span id="person-name" class="font-semibold text-gray-800"></span>
+              <br class="md:hidden" />
+              just booked
+              <span id="package-name" class="font-semibold text-orange-500"></span>
+              package!
+            </p>
+          </div>
+        </div>
+        <button
+          onclick="closePopup()"
+          class="p-1 hover:bg-gray-100 rounded-full transition-colors"
+          aria-label="Close notification"
+        >
+          <i class="fas fa-times text-gray-400 hover:text-gray-600"></i>
+        </button>
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const popup = document.getElementById("popup");
+        const packageNames = [
+          "Quick Marriage",
+          "Mangal Dosha Removal", 
+          "Kumkum Archana"
+        ];
+        const names = [
+          "Rahul S",
+          "Priya P",
+          "Amit K",
+          "Neha S",
+          "Raj M",
+          "Anjali G",
+          "Deepak V", 
+          "Pooja R",
+          "Sanjay M",
+          "Meera K"
+        ];
+
+        function showNotification() {
+          const randomPackage = packageNames[Math.floor(Math.random() * packageNames.length)];
+          const randomName = names[Math.floor(Math.random() * names.length)];
+          
+          document.getElementById("package-name").innerText = randomPackage;
+          document.getElementById("person-name").innerText = randomName;
+          
+          popup.classList.remove("hidden");
+          popup.classList.add("animate-slide-up");
+
+          setTimeout(() => {
+            popup.classList.add("animate-slide-down");
+            setTimeout(() => {
+              popup.classList.add("hidden");
+              popup.classList.remove("animate-slide-down");
+            }, 300);
+          }, 5000);
+        }
+
+        // Show first notification after 5 seconds
+        setTimeout(() => {
+          showNotification();
+          // Then show notifications every 30 seconds
+          setInterval(showNotification, 30000);
+        }, 5000);
+
+        window.closePopup = function() {
+          popup.classList.add("animate-slide-down");
+          setTimeout(() => {
+            popup.classList.add("hidden");
+            popup.classList.remove("animate-slide-down");
+          }, 300);
+        };
+      });
+    </script>
+
+    <style>
+      @keyframes slideUp {
+        from {
+          transform: translateY(100%);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+
+      @keyframes slideDown {
+        from {
+          transform: translateY(0);
+          opacity: 1;
+        }
+        to {
+          transform: translateY(100%);
+          opacity: 0;
+        }
+      }
+
+      .animate-slide-up {
+        animation: slideUp 0.3s ease-out forwards;
+      }
+
+      .animate-slide-down {
+        animation: slideDown 0.3s ease-out forwards;
+      }
+    </style>
+
+    <!--How to Book Progress Bar-->
+    <script>
+      const processSection = document.getElementById("pujaProcessSection");
+      const progressLine = document.getElementById("progressLine");
+      const mobileProgressLine = document.getElementById("mobileProgressLine");
+      const icons = document.querySelectorAll(".process-icon");
+      let lineAnimationStarted = false;
+      let sectionAnimated = false;
+
+      function handleScroll() {
+        const sectionTop = processSection.getBoundingClientRect().top;
+        const triggerPoint = window.innerHeight * 0.7;
+
+        if (sectionTop <= triggerPoint && !sectionAnimated) {
+          // Animate section appearance
+          processSection.style.opacity = "1";
+          sectionAnimated = true;
+
+          // Start icon animations
+          icons.forEach((icon, index) => {
+            setTimeout(() => {
+              icon.style.transform = "scale(1.5)";
+              icon.style.filter = "brightness(1.2)";
+            }, index * 500);
+          });
+
+          // Animate progress lines
+          lineAnimationStarted = true;
+          progressLine.style.width = "100%";
+          mobileProgressLine.style.width = "100%";
+        }
+      }
+
+      window.addEventListener("scroll", handleScroll);
+      handleScroll(); // Initial check
+    </script>
+    <!--Countdown Timer-->
+    <script>
+      // JavaScript remains unchanged
+      function startCountdown() {
+        const targetDate = new Date("June 10, 2025 00:00:00").getTime();
+
+        setInterval(() => {
+          const now = new Date().getTime();
+          const timeLeft = targetDate - now;
+
+          if (timeLeft > 0) {
+            const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(
+              (timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            );
+            const minutes = Math.floor(
+              (timeLeft % (1000 * 60 * 60)) / (1000 * 60)
+            );
+            const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+            document.getElementById(
+              "countdown-timer"
+            ).innerText = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+          } else {
+            document.getElementById("countdown-timer").innerText = "EXPIRED";
+          }
+        }, 1000);
+      }
+
+      startCountdown();
+
+      function redirectToAddToCart(amount, event, for_) {
+          localStorage.setItem('pujaPackageName', event)
+          localStorage.setItem('pujaAmount', amount);
+          localStorage.setItem('for', for_);
+          window.location.href = `AddToCartBatuk-Eng.html`;
+        }
+    </script>
+    <script src="../assets/js/puja.js"></script>
+  </body>
+</html>

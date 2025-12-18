@@ -1,0 +1,1319 @@
+[29-Jun-2025 12:17:05 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:17:13 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:17:13 Asia/Kolkata] Login successful for user: hindumandirpuja
+[29-Jun-2025 12:17:13 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:22:17 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:22:17 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:22:20 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:22:20 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:24:57 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:24:57 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:26:49 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:26:49 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:28:18 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:28:18 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:31:20 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:31:20 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:32:29 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:32:29 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:32:42 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:32:42 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:33:14 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:33:14 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:33:50 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:33:50 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:35:10 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:35:14 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:35:14 Asia/Kolkata] Login successful for user: hindumandirpuja
+[29-Jun-2025 12:35:14 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:43:52 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:43:52 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 12:51:21 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 12:51:21 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 13:02:54 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 13:02:54 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 14:50:14 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 14:50:14 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 14:50:19 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 14:50:19 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 14:50:36 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 14:50:36 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 14:50:39 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 14:50:39 Asia/Kolkata] Login successful for user: hindumandirpuja
+[29-Jun-2025 14:50:39 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 14:51:25 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 14:51:25 Asia/Kolkata] Login successful for user: hindumandirpuja
+[29-Jun-2025 14:51:25 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 16:18:56 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:19:47 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:20:00 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:20:13 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:20:13 Asia/Kolkata] Login successful for user: hindumandirpuja
+[29-Jun-2025 20:20:13 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 20:34:25 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:34:36 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:34:46 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:34:48 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:36:50 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:36:50 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 20:36:50 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:36:50 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 20:36:58 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:36:58 Asia/Kolkata] Login successful for user: hindumandirpuja
+[29-Jun-2025 20:36:58 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 20:37:04 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:37:04 Asia/Kolkata] Login successful for user: hindumandirpuja
+[29-Jun-2025 20:37:04 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 20:37:30 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:37:30 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 20:38:23 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:38:23 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 20:38:24 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 20:38:24 Asia/Kolkata] Required columns check passed.
+[29-Jun-2025 21:16:50 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 21:16:53 Asia/Kolkata] Database connection successful.
+[29-Jun-2025 21:16:53 Asia/Kolkata] Login successful for user: hindumandirpuja
+[29-Jun-2025 21:16:53 Asia/Kolkata] Required columns check passed.
+[30-Jun-2025 06:46:41 Asia/Kolkata] Database connection successful.
+[30-Jun-2025 06:46:44 Asia/Kolkata] Database connection successful.
+[30-Jun-2025 06:46:44 Asia/Kolkata] Login successful for user: hindumandirpuja
+[30-Jun-2025 06:46:44 Asia/Kolkata] Required columns check passed.
+[30-Jun-2025 06:53:44 Asia/Kolkata] Database connection successful.
+[30-Jun-2025 06:53:44 Asia/Kolkata] Login successful for user: hindumandirpuja
+[30-Jun-2025 06:53:44 Asia/Kolkata] Required columns check passed.
+[30-Jun-2025 13:50:13 Asia/Kolkata] Database connection successful.
+[30-Jun-2025 13:50:29 Asia/Kolkata] Database connection successful.
+[30-Jun-2025 13:50:29 Asia/Kolkata] Login successful for user: hindumandirpuja
+[30-Jun-2025 13:50:29 Asia/Kolkata] Required columns check passed.
+[30-Jun-2025 13:50:50 Asia/Kolkata] Database connection successful.
+[30-Jun-2025 13:50:50 Asia/Kolkata] Required columns check passed.
+[30-Jun-2025 15:16:51 Asia/Kolkata] Database connection successful.
+[30-Jun-2025 15:16:54 Asia/Kolkata] Database connection successful.
+[30-Jun-2025 15:16:54 Asia/Kolkata] Login successful for user: hindumandirpuja
+[30-Jun-2025 15:16:54 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 09:18:22 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 09:18:22 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 09:18:22 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 09:46:54 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 09:47:06 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 09:47:07 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 09:47:07 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 10:07:34 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 10:07:47 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 10:07:47 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 10:07:47 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 10:13:00 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 10:13:00 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 10:13:00 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 10:15:37 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 10:15:37 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 10:53:38 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 10:53:39 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 10:53:39 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 11:03:18 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 11:03:18 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 11:03:18 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 11:03:33 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 11:03:33 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 11:03:33 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 11:03:39 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 11:03:39 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 11:03:42 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 11:03:42 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 11:03:42 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 11:45:23 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 11:45:23 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 11:45:23 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 12:17:49 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 12:17:49 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 12:17:49 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 12:20:55 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 12:20:55 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 12:20:55 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 12:46:37 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 12:46:37 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 12:46:37 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 12:53:54 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 12:53:54 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 12:53:54 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 13:21:52 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 13:21:52 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 13:21:52 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 15:06:02 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 15:06:02 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 15:06:02 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 15:11:05 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 15:11:05 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 15:11:05 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 16:37:43 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 16:37:43 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 16:37:43 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 17:28:23 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 17:28:23 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 17:28:23 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 17:41:04 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 17:41:05 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 17:41:05 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 17:53:53 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 17:53:53 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 17:53:53 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 18:38:46 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 18:38:47 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 18:38:47 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 19:04:46 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 19:04:46 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 19:04:46 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 19:32:31 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 19:32:31 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 19:32:31 Asia/Kolkata] Required columns check passed.
+[01-Jul-2025 20:14:10 Asia/Kolkata] Database connection successful.
+[01-Jul-2025 20:14:10 Asia/Kolkata] Login successful for user: hindumandirpuja
+[01-Jul-2025 20:14:10 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 02:03:03 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 02:03:18 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 02:03:18 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 02:03:18 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 07:16:03 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 07:16:04 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 09:10:22 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 09:10:22 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 09:10:22 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 09:10:54 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 09:10:54 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 09:10:54 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 09:59:46 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 09:59:46 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 09:59:46 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 10:07:07 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 10:07:07 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 10:07:07 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 10:08:29 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 10:08:29 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 10:08:29 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 10:21:20 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 10:21:20 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 10:21:20 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 10:33:09 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 10:33:23 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 10:33:23 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 10:33:23 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 10:35:29 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 10:35:29 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 10:35:29 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 11:35:47 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 11:35:47 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 11:35:47 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 11:48:15 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 11:48:15 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 11:48:15 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 11:58:25 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 11:58:26 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 11:58:26 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 12:19:04 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 12:19:04 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 12:19:04 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 12:34:30 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 12:34:30 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 12:34:30 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 12:36:48 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 12:36:48 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 12:36:48 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 12:54:42 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 12:54:42 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 12:54:42 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 13:09:50 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 13:09:51 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 13:09:51 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 13:13:33 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 13:13:33 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 13:13:33 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 14:00:13 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 14:00:13 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 14:00:25 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 14:00:26 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 14:00:28 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 14:00:28 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 14:00:28 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 14:13:27 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 14:13:27 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 14:13:27 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 14:43:19 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 14:43:19 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 14:43:19 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 15:23:38 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 15:23:38 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 15:23:38 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 15:23:57 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 15:23:57 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 15:23:57 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 17:45:01 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 17:45:02 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 17:45:02 Asia/Kolkata] Required columns check passed.
+[02-Jul-2025 18:27:16 Asia/Kolkata] Database connection successful.
+[02-Jul-2025 18:27:16 Asia/Kolkata] Login successful for user: hindumandirpuja
+[02-Jul-2025 18:27:16 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 01:54:35 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 01:54:51 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 01:54:51 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 01:54:51 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 09:12:46 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 09:12:46 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 09:12:46 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 10:36:07 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 10:36:08 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 10:36:08 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 10:42:18 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 10:42:18 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 10:42:18 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 10:51:30 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 10:51:30 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 10:51:30 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 11:52:59 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 11:52:59 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 11:52:59 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 11:53:17 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 11:53:17 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 11:53:17 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 13:36:47 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 13:36:47 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 13:36:47 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 13:47:57 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 13:47:57 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 13:47:57 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 13:48:10 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 13:48:11 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 13:48:13 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 13:48:13 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 13:48:13 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 14:04:39 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 14:04:39 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 14:04:39 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 17:52:42 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 17:52:53 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 17:52:53 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 17:52:53 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 18:00:23 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 18:00:23 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 18:00:23 Asia/Kolkata] Required columns check passed.
+[03-Jul-2025 22:23:16 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 22:23:21 Asia/Kolkata] Database connection successful.
+[03-Jul-2025 22:23:21 Asia/Kolkata] Login successful for user: hindumandirpuja
+[03-Jul-2025 22:23:21 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 07:38:03 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 07:38:04 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 07:38:04 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 09:06:27 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 09:06:27 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 09:06:27 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 09:06:36 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 09:06:36 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 09:06:36 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 09:12:54 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 09:12:54 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 09:12:54 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 09:39:53 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 09:39:53 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 09:39:53 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 09:59:34 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 09:59:34 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 09:59:34 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 11:10:04 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 11:10:04 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 11:10:04 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 11:10:52 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 11:10:52 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 11:10:52 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 11:26:20 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 11:26:20 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 11:26:20 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 12:00:24 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 12:00:24 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 12:00:24 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 12:23:15 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 12:23:15 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 12:23:15 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 13:55:18 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 13:55:18 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 13:55:18 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 14:18:43 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 14:18:43 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 14:18:43 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 17:26:47 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 17:26:47 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 17:26:47 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 17:47:43 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 17:47:44 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 17:47:44 Asia/Kolkata] Required columns check passed.
+[04-Jul-2025 19:13:23 Asia/Kolkata] Database connection successful.
+[04-Jul-2025 19:13:24 Asia/Kolkata] Login successful for user: hindumandirpuja
+[04-Jul-2025 19:13:24 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 03:41:54 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 03:41:54 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 03:41:54 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 09:15:33 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 09:15:33 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 09:15:33 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 09:28:44 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 09:28:45 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 09:28:45 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 10:02:53 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 10:02:53 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 10:02:53 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 10:51:21 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 10:51:21 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 10:51:21 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 10:51:53 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 10:51:53 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 10:51:53 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 10:53:36 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 10:53:36 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 10:53:36 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 11:31:20 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 11:31:20 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 11:31:20 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 11:39:01 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 11:39:01 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 11:39:01 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 12:00:53 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 12:00:53 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 12:00:53 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 12:54:35 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 12:54:35 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 12:54:35 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 12:56:59 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 12:56:59 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 12:56:59 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 13:01:59 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 13:02:00 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 13:02:00 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 13:52:24 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 13:52:24 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 13:52:24 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 15:05:06 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 15:05:06 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 15:05:06 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 15:29:49 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 15:29:58 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 15:29:59 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 15:29:59 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 15:43:07 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 15:43:07 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 15:43:07 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 15:43:16 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 15:43:16 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 15:43:16 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 17:13:28 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 17:13:28 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 17:13:28 Asia/Kolkata] Required columns check passed.
+[05-Jul-2025 20:21:49 Asia/Kolkata] Database connection successful.
+[05-Jul-2025 20:21:49 Asia/Kolkata] Login successful for user: hindumandirpuja
+[05-Jul-2025 20:21:49 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 03:01:35 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 03:01:35 Asia/Kolkata] Login successful for user: hindumandirpuja
+[06-Jul-2025 03:01:35 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 03:07:39 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 03:07:39 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 03:07:42 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 03:07:42 Asia/Kolkata] Login successful for user: hindumandirpuja
+[06-Jul-2025 03:07:42 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 03:08:51 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 03:08:51 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 08:53:57 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 08:53:57 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 09:13:16 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 09:13:16 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 09:13:22 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 09:13:22 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 09:59:11 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 09:59:11 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 10:10:36 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 10:10:36 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 10:20:50 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 10:20:50 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 11:03:56 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 11:03:56 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 11:16:05 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 11:16:05 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 11:23:21 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 11:23:21 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 11:40:19 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 11:40:19 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 11:47:39 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 11:47:39 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 12:16:01 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 12:16:01 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 12:16:04 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 12:16:04 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 12:33:40 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 12:33:40 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 14:07:25 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 14:07:25 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 14:11:14 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 14:12:17 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 14:12:17 Asia/Kolkata] Login successful for user: hindumandirpuja
+[06-Jul-2025 14:12:17 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 14:52:57 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 14:53:00 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 14:53:03 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 14:53:05 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 14:53:11 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 15:18:39 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 15:18:39 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 15:27:47 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 15:27:47 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 16:20:53 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 16:20:53 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 17:15:11 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 17:15:11 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 17:38:31 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 17:38:31 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 20:31:06 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 20:31:06 Asia/Kolkata] Required columns check passed.
+[06-Jul-2025 20:31:16 Asia/Kolkata] Database connection successful.
+[06-Jul-2025 20:31:16 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 01:27:55 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 01:27:55 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 09:28:11 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 09:28:11 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 09:28:19 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 09:28:19 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 10:46:42 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 10:46:42 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 11:00:50 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 11:00:50 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 11:07:08 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 11:07:08 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 11:42:44 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 11:42:44 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 12:37:51 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 12:37:51 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 12:38:03 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 12:38:03 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 12:38:06 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 12:38:06 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 12:38:10 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 12:38:10 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 12:42:59 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 12:42:59 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 12:51:29 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 12:51:29 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 13:53:08 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 13:53:08 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 14:45:38 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 14:45:38 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 14:45:51 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 14:45:51 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 14:46:14 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 14:46:14 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 15:50:49 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 15:50:49 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 15:51:16 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 15:51:16 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 15:51:26 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 15:51:26 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 16:00:15 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 16:00:15 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 16:19:18 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 16:19:18 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 16:37:54 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 16:37:54 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 16:38:10 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 16:38:10 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 16:52:19 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 16:52:19 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 17:08:02 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 17:08:02 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 17:45:54 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 17:45:54 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 18:21:04 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 18:21:04 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 18:42:10 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 20:26:17 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 20:26:17 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 20:56:43 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 20:56:43 Asia/Kolkata] Required columns check passed.
+[07-Jul-2025 21:35:15 Asia/Kolkata] Database connection successful.
+[07-Jul-2025 21:35:15 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 05:26:06 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 05:26:06 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 08:50:06 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 08:50:06 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 09:19:02 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 09:19:02 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 09:53:10 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 09:53:10 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 10:26:38 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 10:26:38 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 10:45:25 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 10:45:25 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 11:00:42 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 11:00:42 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 11:32:56 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 11:32:56 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 12:08:22 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 12:08:22 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 12:34:54 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 12:34:54 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 12:37:23 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 12:37:23 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 12:54:37 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 12:54:37 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 12:54:45 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 12:54:45 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 12:58:18 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 12:58:18 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 13:07:50 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 13:07:50 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 15:48:50 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 15:48:50 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 17:21:30 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 17:21:30 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 17:32:26 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 17:32:26 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 18:01:24 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 18:01:24 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 19:42:55 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 19:42:55 Asia/Kolkata] Required columns check passed.
+[08-Jul-2025 22:07:02 Asia/Kolkata] Database connection successful.
+[08-Jul-2025 22:07:02 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 04:57:00 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 04:57:00 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 09:29:06 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 09:29:06 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 10:23:38 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 10:23:38 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 11:12:41 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 11:12:41 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 11:12:46 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 11:12:46 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 12:05:40 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 12:05:40 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 12:12:26 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 12:12:26 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 12:49:43 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 12:49:43 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 13:05:29 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 13:05:29 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 13:13:06 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 13:13:06 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 13:15:52 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 13:15:52 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 13:19:57 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 13:19:57 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 13:27:19 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 13:27:19 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 13:30:26 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 13:30:26 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 14:09:15 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 14:09:15 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 14:49:12 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 14:49:12 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 14:55:43 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 14:55:43 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 15:04:20 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 15:04:20 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 15:08:52 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 15:08:52 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 15:18:09 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 15:18:09 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 15:18:11 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 15:18:11 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 15:22:46 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 15:22:46 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 15:32:31 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 15:32:31 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 16:28:08 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 16:28:08 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 16:32:05 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 16:32:05 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 16:35:43 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 16:35:43 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 16:57:39 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 16:57:39 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 16:59:46 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 16:59:46 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 17:03:04 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 17:03:04 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 18:20:06 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 18:20:06 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 18:22:57 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 18:22:57 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 18:34:32 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 18:34:32 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 18:41:15 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 18:41:15 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 18:51:05 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 18:51:05 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 21:14:17 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 21:14:17 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 21:25:29 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 21:25:29 Asia/Kolkata] Required columns check passed.
+[09-Jul-2025 22:12:29 Asia/Kolkata] Database connection successful.
+[09-Jul-2025 22:12:29 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 06:58:42 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 06:58:42 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 06:58:47 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 06:58:47 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 08:59:58 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 08:59:58 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 09:00:59 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 09:00:59 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 09:03:59 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 09:03:59 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 09:21:49 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 09:21:49 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 13:27:14 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 13:27:14 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 14:40:09 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 14:40:09 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 14:40:20 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 14:40:20 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 15:08:58 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 15:08:58 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 15:09:08 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 15:09:08 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 16:00:03 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 16:00:03 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 18:46:55 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 18:46:55 Asia/Kolkata] Required columns check passed.
+[10-Jul-2025 18:47:00 Asia/Kolkata] Database connection successful.
+[10-Jul-2025 18:47:00 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 01:50:32 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 01:50:32 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 09:23:51 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 09:23:51 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 10:48:46 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 10:48:46 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 10:59:11 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 10:59:11 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 11:10:58 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 11:10:58 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 11:15:17 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 11:15:17 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 11:15:45 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 11:15:45 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 11:39:04 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 11:39:04 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 11:44:00 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 11:44:00 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 11:44:22 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 11:44:22 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 11:51:58 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 11:51:58 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 11:52:05 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 11:52:05 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 12:00:58 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 12:00:58 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 12:28:22 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 12:28:22 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 12:42:47 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 12:42:47 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 13:22:02 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 13:22:02 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 15:33:53 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 15:33:53 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 15:33:57 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 15:33:57 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 15:34:34 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 15:34:34 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 16:23:37 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 16:23:37 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 16:23:54 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 16:23:54 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 17:10:35 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 17:10:35 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 17:14:39 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 17:14:39 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 17:16:04 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 17:16:04 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 17:18:36 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 17:18:36 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 17:18:43 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 17:18:43 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 18:40:34 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 18:40:34 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 20:29:11 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 20:29:11 Asia/Kolkata] Required columns check passed.
+[11-Jul-2025 20:36:53 Asia/Kolkata] Database connection successful.
+[11-Jul-2025 20:36:53 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 07:09:15 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 07:09:15 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:20:25 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:20:25 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:21:28 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:21:28 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:21:41 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:21:41 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:21:53 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:21:53 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:25:16 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:25:16 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:25:26 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:25:26 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:25:38 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:25:38 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:29:46 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:29:46 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:29:50 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:29:50 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:29:52 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:29:52 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:29:56 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:29:56 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:31:32 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:31:32 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:36:48 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:36:48 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:50:05 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:50:05 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 09:50:09 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 09:50:09 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 10:05:40 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 10:05:40 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 15:25:33 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 15:25:33 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 15:25:40 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 15:25:40 Asia/Kolkata] Required columns check passed.
+[12-Jul-2025 16:54:02 Asia/Kolkata] Database connection successful.
+[12-Jul-2025 16:54:02 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 12:02:54 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 12:02:55 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 14:00:46 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 14:00:46 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 14:00:55 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 14:00:55 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 15:17:10 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 15:17:10 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 16:27:26 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 16:27:26 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 16:43:18 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 16:43:18 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 17:19:30 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 17:19:30 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 18:22:20 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 18:22:20 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 18:23:11 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 18:23:11 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 18:36:12 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 18:36:12 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 19:29:37 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 19:29:37 Asia/Kolkata] Required columns check passed.
+[13-Jul-2025 21:49:43 Asia/Kolkata] Database connection successful.
+[13-Jul-2025 21:49:43 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 05:09:01 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 05:09:01 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 09:16:04 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 09:16:04 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 09:46:57 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 09:46:57 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 10:11:40 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 10:11:40 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 10:43:43 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 10:43:43 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 11:50:24 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 11:50:24 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 12:42:23 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 12:42:23 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 12:42:44 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 12:42:44 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 14:15:29 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 14:15:29 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 14:23:40 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 14:23:40 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 14:33:16 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 14:33:16 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 15:31:22 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 15:31:22 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 16:29:50 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 16:29:50 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 16:34:01 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 16:34:01 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 16:40:20 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 16:40:20 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 16:40:53 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 16:40:53 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 16:49:49 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 16:49:49 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 19:09:18 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 19:09:18 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 19:22:40 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 19:22:40 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 19:55:41 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 19:55:41 Asia/Kolkata] Required columns check passed.
+[14-Jul-2025 21:03:34 Asia/Kolkata] Database connection successful.
+[14-Jul-2025 21:03:34 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 08:26:28 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 08:26:28 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 08:40:15 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 08:40:15 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 10:00:55 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 10:00:55 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 10:01:21 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 10:01:21 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 10:49:52 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 10:49:52 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 10:50:26 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 10:50:26 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 10:50:29 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 10:50:29 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 11:07:31 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 11:07:31 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 11:29:04 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 11:29:04 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 11:33:06 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 11:33:06 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 12:20:32 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 12:20:32 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 12:56:23 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 12:56:23 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 15:17:30 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 15:17:30 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 17:03:49 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 17:03:49 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 19:45:45 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 19:45:45 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 20:06:01 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 20:06:01 Asia/Kolkata] Required columns check passed.
+[15-Jul-2025 22:28:17 Asia/Kolkata] Database connection successful.
+[15-Jul-2025 22:28:17 Asia/Kolkata] Required columns check passed.
+[16-Jul-2025 06:49:41 Asia/Kolkata] Database connection successful.
+[16-Jul-2025 10:27:52 Asia/Kolkata] Database connection successful.
+[16-Jul-2025 10:27:52 Asia/Kolkata] Required columns check passed.
+[16-Jul-2025 10:51:46 Asia/Kolkata] Database connection successful.
+[16-Jul-2025 10:51:46 Asia/Kolkata] Required columns check passed.
+[16-Jul-2025 11:18:34 Asia/Kolkata] Database connection successful.
+[16-Jul-2025 11:18:34 Asia/Kolkata] Required columns check passed.
+[16-Jul-2025 18:30:30 Asia/Kolkata] Database connection successful.
+[16-Jul-2025 18:30:30 Asia/Kolkata] Required columns check passed.
+[16-Jul-2025 18:30:55 Asia/Kolkata] Database connection successful.
+[16-Jul-2025 18:30:55 Asia/Kolkata] Required columns check passed.
+[16-Jul-2025 19:03:27 Asia/Kolkata] Database connection successful.
+[16-Jul-2025 19:03:27 Asia/Kolkata] Required columns check passed.
+[16-Jul-2025 20:18:25 Asia/Kolkata] Database connection successful.
+[16-Jul-2025 20:18:25 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 05:41:25 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 05:41:25 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 09:27:04 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 09:27:04 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 09:32:21 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 09:32:21 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 09:44:44 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 09:44:44 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 09:49:27 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 09:49:27 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 09:53:45 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 09:53:45 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 10:03:23 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 10:03:23 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 10:12:21 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 10:12:21 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 10:13:46 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 10:13:46 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 10:22:46 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 10:22:46 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 10:53:05 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 10:53:05 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 10:53:09 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 10:53:09 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 10:57:48 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 10:57:48 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 11:15:34 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 11:15:34 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 11:40:10 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 11:40:10 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 11:45:53 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 11:45:53 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 12:23:05 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 12:23:05 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 12:35:41 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 12:35:41 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 12:49:08 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 12:49:08 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 14:08:16 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 14:08:16 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 14:22:01 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 14:22:01 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 14:28:34 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 14:28:34 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 15:19:03 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 15:19:03 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 16:59:15 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 16:59:15 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 16:59:29 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 16:59:29 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 18:04:43 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 18:04:43 Asia/Kolkata] Required columns check passed.
+[17-Jul-2025 19:01:07 Asia/Kolkata] Database connection successful.
+[17-Jul-2025 19:01:07 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 09:35:15 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 09:35:15 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 09:41:47 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 09:41:47 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 11:20:18 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 11:20:18 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 11:28:53 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 11:28:53 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 11:35:16 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 11:35:16 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 11:51:04 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 11:51:04 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 11:54:49 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 11:54:49 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 11:58:10 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 11:58:10 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 12:51:04 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 12:51:04 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 12:51:08 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 12:51:08 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 13:36:41 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 13:36:41 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 14:25:18 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 14:25:18 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 15:23:50 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 15:23:50 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 16:50:30 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 16:50:30 Asia/Kolkata] Required columns check passed.
+[18-Jul-2025 21:31:08 Asia/Kolkata] Database connection successful.
+[18-Jul-2025 21:31:08 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 06:20:02 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 06:20:02 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 09:40:59 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 09:40:59 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 09:41:12 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 09:41:12 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 10:53:18 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 10:53:18 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 10:54:07 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 10:54:07 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 11:00:31 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 11:00:31 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 11:01:37 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 11:01:37 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 11:14:06 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 11:14:06 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 11:15:14 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 11:15:14 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 15:29:32 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 15:29:32 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 15:59:21 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 15:59:21 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 18:14:17 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 18:14:17 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 18:26:16 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 18:26:16 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 18:26:24 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 18:26:24 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 18:26:32 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 18:26:32 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 18:26:56 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 18:26:56 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 19:50:22 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 19:50:22 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 19:50:33 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 19:50:33 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 19:52:40 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 19:52:40 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 20:29:59 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 20:29:59 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 20:30:07 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 20:30:07 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 20:32:42 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 20:32:42 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 21:08:27 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 21:08:27 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 21:46:53 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 21:46:53 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 21:47:01 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 21:47:01 Asia/Kolkata] Required columns check passed.
+[19-Jul-2025 21:47:04 Asia/Kolkata] Database connection successful.
+[19-Jul-2025 21:47:04 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 02:42:31 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 02:42:31 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 02:42:49 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 02:42:49 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 09:13:12 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 09:13:12 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 09:53:52 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 09:53:52 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 09:53:59 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 09:53:59 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 10:02:53 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 10:02:53 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 10:09:39 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 10:09:39 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 10:11:15 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 10:11:15 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 10:16:58 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 10:16:58 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 10:31:09 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 10:31:09 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 12:20:26 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 12:20:26 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 13:31:34 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 13:31:34 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 13:31:54 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 13:31:54 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 13:35:44 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 13:35:44 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 13:59:05 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 13:59:05 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 14:05:20 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 14:05:20 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 15:22:24 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 15:22:24 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 15:22:31 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 15:22:31 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 15:22:37 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 15:22:37 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 16:24:48 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 16:24:48 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 16:24:55 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 16:24:55 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 18:06:06 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 18:06:06 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 19:05:33 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 19:05:33 Asia/Kolkata] Required columns check passed.
+[20-Jul-2025 21:04:27 Asia/Kolkata] Database connection successful.
+[20-Jul-2025 21:04:27 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 09:17:57 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 09:17:57 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 09:20:15 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 09:20:15 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 09:39:27 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 09:39:27 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 09:39:50 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 09:39:50 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 09:45:52 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 09:45:52 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 09:52:01 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 09:52:01 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 10:33:12 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 10:33:12 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 10:52:47 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 10:52:47 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 11:00:16 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 11:00:16 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 11:15:58 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 11:15:58 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 11:38:18 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 11:38:18 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 11:57:42 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 11:57:42 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 11:57:49 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 11:57:49 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 12:14:20 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 12:14:20 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 12:17:46 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 12:17:46 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 12:33:52 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 12:33:52 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 13:02:10 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 13:02:10 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 13:02:16 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 13:02:16 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 13:38:17 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 13:38:17 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 13:38:32 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 13:38:32 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 13:52:37 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 13:52:37 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 14:37:51 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 14:37:51 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 14:55:53 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 14:55:53 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 14:56:47 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 14:56:48 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 15:14:35 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 15:14:35 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 19:09:33 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 19:09:33 Asia/Kolkata] Required columns check passed.
+[21-Jul-2025 20:10:05 Asia/Kolkata] Database connection successful.
+[21-Jul-2025 20:10:05 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 05:04:02 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 05:04:02 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 08:50:42 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 08:50:42 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 08:50:50 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 08:50:50 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 09:40:38 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 09:40:38 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 09:40:51 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 09:40:51 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 09:41:16 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 09:41:16 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 09:43:16 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 09:43:16 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 09:59:16 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 09:59:16 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 10:09:06 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 10:09:06 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 10:39:33 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 10:39:33 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 10:52:40 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 10:52:42 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 11:07:03 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 11:07:03 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 11:30:29 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 11:30:29 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 11:36:11 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 11:36:11 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 11:58:09 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 11:58:09 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 12:13:07 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 12:13:07 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 18:13:56 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 18:13:56 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 19:32:09 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 19:32:09 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 19:33:09 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 19:33:09 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 19:46:06 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 19:46:06 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 19:46:31 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 19:46:31 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 20:18:51 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 20:18:51 Asia/Kolkata] Required columns check passed.
+[22-Jul-2025 20:44:22 Asia/Kolkata] Database connection successful.
+[22-Jul-2025 20:44:22 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 10:08:05 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 10:08:05 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 10:23:14 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 10:23:14 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 10:43:00 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 10:43:00 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 10:43:46 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 10:43:46 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 10:44:17 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 10:44:17 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 11:19:45 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 11:19:45 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 11:30:21 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 11:30:21 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 11:59:24 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 11:59:24 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 12:07:57 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 12:07:57 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 12:37:04 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 12:37:04 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 12:37:13 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 12:37:13 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 12:38:41 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 12:38:41 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 12:47:23 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 12:47:23 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 13:44:22 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 13:44:22 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 14:19:14 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 14:19:14 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 15:21:43 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 15:21:43 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 15:54:25 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 15:54:25 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 17:22:51 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 17:22:51 Asia/Kolkata] Required columns check passed.
+[23-Jul-2025 19:02:02 Asia/Kolkata] Database connection successful.
+[23-Jul-2025 19:02:02 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 07:35:52 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 07:35:52 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 07:40:15 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 07:40:15 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 07:43:05 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 07:43:05 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 07:54:56 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 07:54:56 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 08:03:02 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 08:03:02 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 08:13:45 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 08:13:45 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 08:49:05 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 08:49:05 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 08:52:06 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 08:52:06 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 09:45:03 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 09:45:03 Asia/Kolkata] Required columns check passed.
+[24-Jul-2025 14:02:25 Asia/Kolkata] Database connection successful.
+[24-Jul-2025 14:02:25 Asia/Kolkata] Required columns check passed.
+[25-Jul-2025 10:39:22 Asia/Kolkata] Database connection successful.
+[25-Jul-2025 10:39:22 Asia/Kolkata] Required columns check passed.
+[26-Jul-2025 19:07:20 Asia/Kolkata] Database connection successful.
+[26-Jul-2025 19:07:20 Asia/Kolkata] Required columns check passed.
+[26-Jul-2025 19:07:24 Asia/Kolkata] Database connection successful.
+[26-Jul-2025 19:07:24 Asia/Kolkata] Database connection successful.
+[26-Jul-2025 20:04:34 Asia/Kolkata] Database connection successful.
+[27-Jul-2025 09:08:42 Asia/Kolkata] Database connection successful.
+[27-Jul-2025 09:08:44 Asia/Kolkata] Database connection successful.
+[27-Jul-2025 09:08:44 Asia/Kolkata] Login successful for user: hindumandirpuja
+[27-Jul-2025 09:08:44 Asia/Kolkata] Required columns check passed.
+[27-Jul-2025 11:02:57 Asia/Kolkata] Database connection successful.
+[27-Jul-2025 11:02:57 Asia/Kolkata] Login successful for user: hindumandirpuja
+[27-Jul-2025 11:02:57 Asia/Kolkata] Required columns check passed.
+[27-Jul-2025 13:01:49 Asia/Kolkata] Database connection successful.
+[27-Jul-2025 13:01:49 Asia/Kolkata] Login successful for user: hindumandirpuja
+[27-Jul-2025 13:01:49 Asia/Kolkata] Required columns check passed.
+[27-Jul-2025 15:26:24 Asia/Kolkata] Database connection successful.
+[27-Jul-2025 15:26:24 Asia/Kolkata] Required columns check passed.
+[30-Jul-2025 19:25:24 Asia/Kolkata] Database connection successful.
+[30-Jul-2025 19:25:24 Asia/Kolkata] Required columns check passed.
+[30-Jul-2025 19:25:32 Asia/Kolkata] Database connection successful.
+[30-Jul-2025 22:02:50 Asia/Kolkata] Database connection successful.
+[30-Jul-2025 22:02:50 Asia/Kolkata] Required columns check passed.
+[30-Jul-2025 22:13:56 Asia/Kolkata] Database connection successful.
+[30-Jul-2025 22:13:56 Asia/Kolkata] Required columns check passed.
+[30-Jul-2025 22:18:19 Asia/Kolkata] Database connection successful.
+[30-Jul-2025 22:18:19 Asia/Kolkata] Required columns check passed.
+[31-Jul-2025 13:45:13 Asia/Kolkata] Database connection successful.
+[31-Jul-2025 13:45:13 Asia/Kolkata] Required columns check passed.
+[31-Jul-2025 13:56:15 Asia/Kolkata] Database connection successful.
+[31-Jul-2025 13:56:15 Asia/Kolkata] Required columns check passed.
+[31-Jul-2025 13:56:16 Asia/Kolkata] Database connection successful.
+[31-Jul-2025 13:56:16 Asia/Kolkata] Required columns check passed.
+[31-Jul-2025 13:56:22 Asia/Kolkata] Database connection successful.
+[31-Jul-2025 13:56:22 Asia/Kolkata] Required columns check passed.
+[31-Jul-2025 13:56:38 Asia/Kolkata] Database connection successful.
+[31-Jul-2025 13:56:39 Asia/Kolkata] Required columns check passed.
+[01-Aug-2025 08:21:48 Asia/Kolkata] Database connection successful.
+[01-Aug-2025 08:21:48 Asia/Kolkata] Required columns check passed.
+[02-Aug-2025 06:40:39 Asia/Kolkata] Database connection successful.
+[02-Aug-2025 06:40:39 Asia/Kolkata] Required columns check passed.
+[07-Aug-2025 13:41:19 Asia/Kolkata] Database connection successful.
+[07-Aug-2025 13:41:19 Asia/Kolkata] Required columns check passed.
+[07-Aug-2025 15:21:39 Asia/Kolkata] Database connection successful.
+[07-Aug-2025 15:21:39 Asia/Kolkata] Required columns check passed.
+[08-Aug-2025 14:22:21 Asia/Kolkata] Database connection successful.
+[08-Aug-2025 14:22:21 Asia/Kolkata] Required columns check passed.
+[08-Aug-2025 17:01:38 Asia/Kolkata] Database connection successful.
+[08-Aug-2025 17:01:38 Asia/Kolkata] Required columns check passed.
+[09-Aug-2025 02:42:36 Asia/Kolkata] Database connection successful.
+[10-Aug-2025 08:39:07 Asia/Kolkata] Database connection successful.
+[10-Aug-2025 08:39:07 Asia/Kolkata] Required columns check passed.
+[11-Aug-2025 21:43:26 Asia/Kolkata] Database connection successful.
+[11-Aug-2025 21:43:26 Asia/Kolkata] Required columns check passed.
+[12-Aug-2025 08:49:57 Asia/Kolkata] Database connection successful.
+[12-Aug-2025 08:49:57 Asia/Kolkata] Required columns check passed.
+[12-Aug-2025 11:48:47 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 07:06:06 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 07:06:10 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 07:06:10 Asia/Kolkata] Login successful for user: hindumandirpuja
+[13-Aug-2025 07:06:10 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:47:41 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:48:03 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:48:03 Asia/Kolkata] Login successful for user: hindumandirpuja
+[13-Aug-2025 17:48:03 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:48:25 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:48:25 Asia/Kolkata] Login successful for user: hindumandirpuja
+[13-Aug-2025 17:48:25 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:48:31 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:48:31 Asia/Kolkata] Login successful for user: hindumandirpuja
+[13-Aug-2025 17:48:31 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:49:58 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:49:58 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:51:10 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:51:10 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:52:55 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:52:55 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:53:02 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:53:02 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:53:03 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:53:03 Asia/Kolkata] Required columns check passed.
+[13-Aug-2025 17:54:07 Asia/Kolkata] Database connection successful.
+[13-Aug-2025 17:54:07 Asia/Kolkata] Required columns check passed.

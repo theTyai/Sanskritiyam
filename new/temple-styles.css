@@ -1,0 +1,144 @@
+/* CSS styles matching your existing design */
+.temple-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin: 20px;
+  transition: transform 0.3s ease;
+}
+
+.temple-card:hover {
+  transform: translateY(-5px);
+}
+
+.temple-image {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.temple-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.temple-content {
+  padding: 20px;
+}
+
+.temple-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.temple-location {
+  display: flex;
+  align-items: center;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.location-icon {
+  margin-right: 5px;
+}
+
+.participate-btn {
+  background: #ff6b35;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.participate-btn:hover {
+  background: #e55a2b;
+}
+
+.details-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.page-header h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.puja-description {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.package-card {
+  border: 2px solid #ff6b35;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px 0;
+  background: white;
+}
+
+.package-card h3 {
+  color: #ff6b35;
+  margin-bottom: 15px;
+}
+
+.package-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.package-card li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.temple-info {
+  background: #f0f8ff;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  margin-right: 15px;
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.price {
+  font-weight: bold;
+  color: #ff6b35;
+}
+
+.remove-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}

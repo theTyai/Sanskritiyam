@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hindu Mandir Puja - Book Pujas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Header Styles */
+        .header {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: #ff6b35;
+            border-radius: 50%;
+            margin-right: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+        }
+
+        .logo-text h2 {
+            color: #ff6b35;
+            font-size: 20px;
+            margin-bottom: 2px;
+        }
+
+        .logo-text p {
+            color: #666;
+            font-size: 12px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #ff6b35;
+        }
+
+        .hindi-btn {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* Main Content */
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .page-title h1 {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .page-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: #ff6b35;
+            margin: 10px auto;
+        }
+
+        /* Temple Grid */
+        .temple-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .temple-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .temple-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .temple-image {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .temple-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .temple-card:hover .temple-image img {
+            transform: scale(1.05);
+        }
+
+        .temple-content {
+            padding: 25px;
+        }
+
+        .temple-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .temple-location {
+            display: flex;
+            align-items: center;
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .location-icon {
+            margin-right: 8px;
+            color: #ff6b35;
+        }
+
+        .participate-btn {
+            background: linear-gradient(135deg, #ff6b35, #e55a2b);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .participate-btn:hover {
+            background: linear-gradient(135deg, #e55a2b, #d14d20);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(229, 90, 43, 0.4);
+        }
+
+        /* Details Page Styles */
+        .details-page {
+            display: none;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .details-header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 2px solid #f0f0f0;
+            margin-bottom: 30px;
+        }
+
+        .details-header h1 {
+            font-size: 32px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .details-header .temple-location {
+            justify-content: center;
+            font-size: 16px;
+            color: #666;
+        }
+
+        .puja-description {
+            background: linear-gradient(135deg, #fff8f5, #ffeee8);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+            border-left: 5px solid #ff6b35;
+        }
+
+        .puja-description h2 {
+            color: #ff6b35;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .puja-description h3 {
+            color: #333;
+            font-size: 20px;
+            margin: 20px 0 15px 0;
+        }
+
+        .puja-description p {
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .puja-description ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .puja-description li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .puja-description li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #ff6b35;
+            font-weight: bold;
+        }
+
+        .puja-packages {
+            margin: 40px 0;
+        }
+
+        .puja-packages h2 {
+            text-align: center;
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .package-card {
+            border: 3px solid #ff6b35;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px 0;
+            background: white;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .package-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #ff6b35, #e55a2b);
+        }
+
+        .package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.2);
+        }
+
+        .package-card h3 {
+            color: #ff6b35;
+            font-size: 22px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .package-card ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 25px;
+        }
+
+        .package-card li {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: relative;
+            padding-left: 30px;
+            line-height: 1.6;
+        }
+
+        .package-card li:before {
+            content: '🕉️';
+            position: absolute;
+            left: 0;
+            top: 12px;
+        }
+
+        .temple-info {
+            background: linear-gradient(135deg, #f0f8ff, #e6f3ff);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+            border-left: 5px solid #4a90e2;
+        }
+
+        .temple-info h2 {
+            color: #4a90e2;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .temple-info p {
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        /* Cart Page Styles */
+        .cart-page {
+            display: none;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .cart-header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #f0f0f0;
+            margin-bottom: 30px;
+        }
+
+        .cart-header h1 {
+            font-size: 28px;
+            color: #333;
+        }
+
+        .cart-items {
+            margin-bottom: 30px;
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            border: 2px solid #f0f0f0;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .cart-item:hover {
+            border-color: #ff6b35;
+            box-shadow: 0 5px 15px rgba(255, 107, 53, 0.1);
+        }
+
+        .cart-item-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            margin-right: 20px;
+            object-fit: cover;
+        }
+
+        .cart-item-details {
+            flex: 1;
+        }
+
+        .cart-item-details h4 {
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .cart-item-details p {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #ff6b35;
+            font-size: 20px;
+        }
+
+        .remove-btn {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .remove-btn:hover {
+            background: #c82333;
+        }
+
+        .cart-total {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .cart-total h3 {
+            font-size: 24px;
+            color: #333;
+        }
+
+        .pay-btn {
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 18px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .pay-btn:hover {
+            background: linear-gradient(135deg, #20c997, #17a2b8);
+            transform: translateY(-2px);
+        }
+
+        /* Back Button */
+        .back-btn {
+            background: #6c757d;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-bottom: 20px;
+            transition: background 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #5a6268;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-menu {
+                gap: 15px;
+            }
+
+            .temple-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .page-title h1 {
+                font-size: 28px;
+            }
+
+            .details-header h1 {
+                font-size: 24px;
+            }
+
+            .cart-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .cart-item-img {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">🕉️</div>
+                <div class="logo-text">
+                    <h2>Hindu Mandir Puja</h2>
+                    <p>Your faith & our service</p>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#" onclick="showMainPage()">Home</a></li>
+                    <li><a href="#">Pujas</a></li>
+                    <li><a href="#">Prasad</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </nav>
+            <button class="hindi-btn">In Hindi</button>
+        </div>
+    </header>
+
+    <!-- Main Page -->
+    <div id="mainPage" class="main-container">
+        <div class="page-title">
+            <h1>Book Pujas</h1>
+        </div>
+
+        <div class="temple-grid">
+            <!-- Existing Temple Cards (keeping your original ones) -->
+            <div class="temple-card">
+                <div class="temple-image">
+                    <img src="/placeholder.svg?height=250&width=400" alt="Mangala Gauri Mandir">
+                </div>
+                <div class="temple-content">
+                    <h3 class="temple-title">Mangala Gauri Mandir Kashi - Puja for Marriage</h3>
+                    <div class="temple-location">
+                        <span class="location-icon">📍</span>
+                        <span>Mangala Gauri Temple, Kashi</span>
+                    </div>
+                    <button class="participate-btn">Participate Now</button>
+                </div>
+            </div>
+
+            <div class="temple-card">
+                <div class="temple-image">
+                    <img src="/placeholder.svg?height=250&width=400" alt="Santaneshwar Mahadev">
+                </div>
+                <div class="temple-content">
+                    <h3 class="temple-title">Santaneshwar Mahadev Rudrabhishek Puja</h3>
+                    <div class="temple-location">
+                        <span class="location-icon">📍</span>
+                        <span>Santaneshwar Mahadev, Kashi</span>
+                    </div>
+                    <button class="participate-btn">Participate Now</button>
+                </div>
+            </div>
+
+            <div class="temple-card">
+                <div class="temple-image">
+                    <img src="/placeholder.svg?height=250&width=400" alt="Mahamrityunjaya Mantra">
+                </div>
+                <div class="temple-content">
+                    <h3 class="temple-title">Mahamrityunjaya Mantra Chanting & Rudrabhishek</h3>
+                    <div class="temple-location">
+                        <span class="location-icon">📍</span>
+                        <span>Mrityu Mahadev Temple, Varanasi</span>
+                    </div>
+                    <button class="participate-btn">Participate Now</button>
+                </div>
+            </div>
+
+            <!-- NEW TEMPLE CARDS -->
+            <!-- Hanuman Garhi Mandir -->
+            <div class="temple-card">
+                <div class="temple-image">
+                    <img src="/placeholder.svg?height=250&width=400" alt="Hanuman Garhi Mandir">
+                </div>
+                <div class="temple-content">
+                    <h3 class="temple-title">Hanuman Garhi Mandir - Sankat Mochan Puja</h3>
+                    <div class="temple-location">
+                        <span class="location-icon">📍</span>
+                        <span>Hanuman Garhi, Ayodhya</span>
+                    </div>
+                    <button class="participate-btn" onclick="openHanumanGarhiDetails()">Participate Now</button>
+                </div>
+            </div>
+
+            <!-- Satyanarayan Katha Puja -->
+            <div class="temple-card">
+                <div class="temple-image">
+                    <img src="/placeholder.svg?height=250&width=400" alt="Adi Keshava Mandir">
+                </div>
+                <div class="temple-content">
+                    <h3 class="temple-title">Satyanarayan Katha Puja</h3>
+                    <div class="temple-location">
+                        <span class="location-icon">📍</span>
+                        <span>Adi Keshava Mandir, Kashi</span>
+                    </div>
+                    <button class="participate-btn" onclick="openSatyanarayanKathaDetails()">Participate Now</button>
+                </div>
+            </div>
+
+            <!-- Continuing with existing temples -->
+            <div class="temple-card">
+                <div class="temple-image">
+                    <img src="/placeholder.svg?height=250&width=400" alt="Rinamukteshwar Mahadev">
+                </div>
+                <div class="temple-content">
+                    <h3 class="temple-title">Rinamukteshwar Mahadev Mandir Puja</h3>
+                    <div class="temple-location">
+                        <span class="location-icon">📍</span>
+                        <span>Rinamukteshwar Mahadev Temple, Kashi</span>
+                    </div>
+                    <button class="participate-btn">Participate Now</button>
+                </div>
+            </div>
+
+            <div class="temple-card">
+                <div class="temple-image">
+                    <img src="/placeholder.svg?height=250&width=400" alt="Maa Kamakhya Devi">
+                </div>
+                <div class="temple-content">
+                    <h3 class="temple-title">Maa Kamakhya Devi Mandir</h3>
+                    <div class="temple-location">
+                        <span class="location-icon">📍</span>
+                        <span>Maa Kamakhya Devi Mandir, Kashi</span>
+                    </div>
+                    <button class="participate-btn">Participate Now</button>
+                </div>
+            </div>
+
+            <div class="temple-card">
+                <div class="temple-image">
+                    <img src="/placeholder.svg?height=250&width=400" alt="Chintamani Ganesh">
+                </div>
+                <div class="temple-content">
+                    <h3 class="temple-title">Chintamani Ganesh Puja</h3>
+                    <div class="temple-location">
+                        <span class="location-icon">📍</span>
+                        <span>Chintamani Ganesh Mandir, Kashi</span>
+                    </div>
+                    <button class="participate-btn">Participate Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hanuman Garhi Details Page -->
+    <div id="hanumanGarhiDetailsPage" class="details-page">
+        <button class="back-btn" onclick="showMainPage()">← Back to Main Page</button>
+        
+        <div class="details-header">
+            <h1>Hanuman Garhi Mandir - Sankat Mochan Puja</h1>
+            <div class="temple-location">
+                <span class="location-icon">📍</span>
+                <span>Hanuman Garhi, Ayodhya</span>
+            </div>
+        </div>
+        
+        <div class="puja-description">
+            <h2>पूजा का महत्व</h2>
+            <p>भगवान हनुमान जिन्हें उनकी असीम शक्ति और अटूट भक्ति के लिए पूजा जाता है, वही हैं हमारे संकटमोचन जो कलियुग के सबसे जाग्रत और कृपालु देवता माने जाते हैं। उनका नाम लेते ही संकटों का नाश होता है और मन में नई ऊर्जा का संचार होता है।</p>
+            
+            <p>वेदों में कहा गया है जब पूजा सच्चे मंत्रों और गहरी श्रद्धा से की जाती है, तो वह सिर्फ एक परंपरा नहीं बल्कि ईश्वर से सीधा संवाद बन जाती है। यह वह स्थान है जहाँ भगवान हनुमान का विशेष वास है। यहाँ की गई पूजा जीवन के दुख, डर और नकारात्मकता को हरती है और मन में विश्वास आत्मबल और शांति भरती है।</p>
+            
+            <h3>पूजा के दिव्य लाभ</h3>
+            <ul>
+                <li><strong>संकटों से रक्षा और भय का नाश</strong> - जब जीवन में एक के बाद एक परेशानियाँ आने लगें हर रास्ता बंद लगे और मन में अज्ञात भय बैठ जाए तब श्री हनुमान जी की पूजा एक ऐसा दिव्य उपाय है जो न केवल संकटों को हरता है, बल्कि आत्मा को भी शक्ति देता है।</li>
+                <li><strong>शनि और अन्य ग्रह दोषों से सुरक्षा</strong> - शनि की साढ़ेसाती राहु-केतु का प्रभाव या मंगल दोष ये सभी ग्रह दोष मनुष्य के भाग्य पर गहरा असर डालते हैं। लेकिन हनुमान जी ही वो एकमात्र देवता हैं जिनकी भक्ति से इन सभी ग्रहों का प्रकोप शांत हो जाता है।</li>
+                <li><strong>घर में सुख-शांति और समृद्धि</strong> - जब घर में बार-बार तनाव हो बात-बात पर क्लेश हो या पैसे आने के बावजूद धन टिकता न हो तो हनुमान जी की पूजा न केवल संकट हरती है बल्कि घर को सुख शांति और आर्थिक स्थिति में सुधार और स्थिरता आती है।</li>
+                <li><strong>कष्टों से मुक्ति</strong> - कष्टों से मुक्ति पाने का सबसे शक्तिशाली उपाय है। संकटमोचन हनुमान जी वह दिव्य शक्ति हैं जो भक्त के हर प्रकार के कष्ट को हर लेते हैं चाहे वह शारीरिक हो, मानसिक, पारिवारिक या आध्यात्मिक।</li>
+            </ul>
+        </div>
+
+        <div class="puja-packages">
+            <h2>पूजा पैकेज</h2>
+            
+            <div class="package-card">
+                <h3>व्यक्तिगत संकल्प पूजा - ₹851</h3>
+                <ul>
+                    <li>पंडित जी आपके नाम और गोत्र का संकल्प में उच्चारण करेंगे।</li>
+                    <li>आप वीडियो कॉल के ज़रिए पूजा में लाइव शामिल हो सकते हैं।</li>
+                    <li>पूजा का वीडियो (आपके नाम के संकल्प सहित) WhatsApp पर भेजा जाएगा।</li>
+                </ul>
+                <button class="participate-btn" onclick="addToCart('hanuman-personal', 851, 'Hanuman Garhi Mandir', 'व्यक्तिगत संकल्प पूजा')">Participate Now</button>
+            </div>
+
+            <div class="package-card">
+                <h3>पति-पत्नी संकल्प पूजा - ₹1051</h3>
+                <ul>
+                    <li>पंडित जी आप और आपके जीवनसाथी के नाम और गोत्र का उच्चारण करेंगे।</li>
+                    <li>वीडियो कॉल के माध्यम से आप दोनों पूजा में लाइव भाग ले सकते हैं।</li>
+                    <li>पूजा का वीडियो (आप दोनों के नाम के साथ) WhatsApp पर भेजा जाएगा।</li>
+                    <li>फल, मिठाई और मेवा अर्पित किए जाएंगे और प्रसाद आपके पते पर भेजा जाएगा।</li>
+                </ul>
+                <button class="participate-btn" onclick="addToCart('hanuman-couple', 1051, 'Hanuman Garhi Mandir', 'पति-पत्नी संकल्प पूजा')">Participate Now</button>
+            </div>
+
+            <div class="package-card">
+                <h3>परिवार संकल्प पूजा - ₹1251</h3>
+                <ul>
+                    <li>पंडित जी आपके पूरे परिवार के नाम और गोत्र का संकल्प में उच्चारण करेंगे।</li>
+                    <li>पूजा में आप वीडियो कॉल के ज़रिए लाइव भाग ले सकते हैं।</li>
+                    <li>पूजा का वीडियो (पूरे परिवार के नाम के संकल्प सहित) WhatsApp पर भेजा जाएगा।</li>
+                    <li>फल, मिठाई और मेवा अर्पित किए जाएंगे और प्रसाद आपके घर के पते पर भेजा जाएगा।</li>
+                </ul>
+                <button class="participate-btn" onclick="addToCart('hanuman-family', 1251, 'Hanuman Garhi Mandir', 'परिवार संकल्प पूजा')">Participate Now</button>
+            </div>
+        </div>
+
+        <div class="temple-info">
+            <h2>मंदिर की जानकारी</h2>
+            <p>यह प्राचीन मंदिर अपने चमत्कारी प्रभावों और दिव्य ऊर्जा के लिए पूरे भारतवर्ष में विख्यात है। पौराणिक मान्यता है कि लंका विजय के उपरांत जब भगवान राम अयोध्या लौटे, तो उन्होंने अपने प्रिय सेवक हनुमानजी को अयोध्या की रक्षा का कार्य सौंपा और यह स्थान उन्हें निवास हेतु प्रदान किया। यही कारण है कि हनुमानगढ़ी, अयोध्या का हृदय मानी जाती है — एक ऐसी पीठ, जहां संकटों का अंत होता है और मनोकामनाएं पूर्ण होती हैं।</p>
+            
+            <p>मंदिर का निर्माण ऐतिहासिक रूप से लगभग 10वीं शताब्दी से जुड़ा है, लेकिन इसका वास्तविक विस्तार और पूजा-व्यवस्था लगभग 300 वर्ष पूर्व स्वामी अभयरामदास जी के मार्गदर्शन में, नवाब सिराजुद्दौला द्वारा कराई गई थी। यह दर्शाता है कि यह मंदिर केवल धर्म नहीं, सांस्कृतिक सौहार्द्र का भी प्रतीक है।</p>
+            
+            <p>मुख्य गर्भगृह में मां अंजनी की भव्य मूर्ति विराजमान है, जिनकी गोद में बालरूप हनुमानजी बैठे हैं — यह दृश्य श्रद्धा, ममता और शक्ति का अद्वितीय संगम है। मंदिर की दीवारों पर रामायण के अद्भुत प्रसंगों का चित्रण है, जो भक्तों को हर क्षण मर्यादा पुरुषोत्तम श्रीराम की जीवन यात्रा से जोड़ता है।</p>
+        </div>
+    </div>
+
+    <!-- Satyanarayan Katha Details Page -->
+    <div id="satyanarayanKathaDetailsPage" class="details-page">
+        <button class="back-btn" onclick="showMainPage()">← Back to Main Page</button>
+        
+        <div class="details-header">
+            <h1>Satyanarayan Katha Puja</h1>
+            <div class="temple-location">
+                <span class="location-icon">📍</span>
+                <span>Adi Keshava Mandir, Kashi</span>
+            </div>
+        </div>
+        
+        <div class="puja-description">
+            <h2>पूजा के बारे में</h2>
+            <p>पद्म पुराण और स्कंद पुराण में सत्यनारायण कथा का विशेष महत्त्व बताया गया है। इस कथा का श्रवण और पूजन करने से व्यक्ति को धर्म, अर्थ, काम और मोक्ष – चारों पुरुषार्थ की प्राप्ति होती है। एकादशी स्वयं भगवान विष्णु को प्रिय तिथि है, और जब इस दिन सत्यनारायण की कथा की जाती है, तो यह "त्रिगुण फलदायक" बन जाती है इस कथा के प्रभाव से असंभव कार्य भी संभव हो जाते हैं और जीवन में चल रही सभी बाधाएं स्वतः समाप्त हो जाती हैं।</p>
+            
+            <h3>सत्यनारायण कथा के लाभ</h3>
+            <ul>
+                <li><strong>बेहतर स्वास्थ्य और दीर्घायु</strong> - यह कथा नकारात्मक ऊर्जा, शारीरिक रोगों और दैविक बाधाओं को दूर करती है। जो लोग लगातार मानसिक या पारिवारिक तनाव में रहते हैं, उन्हें शांति मिलती है।</li>
+                <li><strong>मनोकामना पूर्ति</strong> - कथा सुनने और करवाने से अपूर्ण कार्य सिद्ध होते हैं। चाहे विवाह, संतान, नौकरी या व्यापार हर प्रकार की मनोकामना पूरी होती है।</li>
+                <li><strong>मानसिक शांति और सकारात्मकता</strong> - शांति और संतुलन का अनुभव करें, तनाव को कम करें और जीवन से नकारात्मकता को दूर करें।</li>
+                <li><strong>मोक्ष की प्राप्ति</strong> - पद्म पुराण के अनुसार, यह कथा न केवल इस जन्म की समस्याएँ दूर करती है, बल्कि पूर्व जन्मों के पापों का क्षय कर देती है और व्यक्ति को मोक्ष की ओर ले जाती है।</li>
+            </ul>
+        </div>
+
+        <div class="puja-packages">
+            <h2>पूजा पैकेज</h2>
+            
+            <div class="package-card">
+                <h3>व्यक्तिगत संकल्प पूजा - ₹851</h3>
+                <ul>
+                    <li>पंडित जी आपके नाम और गोत्र का संकल्प में उच्चारण करेंगे।</li>
+                    <li>आप वीडियो कॉल के ज़रिए पूजा में लाइव शामिल हो सकते हैं।</li>
+                    <li>पूजा का वीडियो (आपके नाम के संकल्प सहित) WhatsApp पर भेजा जाएगा।</li>
+                </ul>
+                <button class="participate-btn" onclick="addToCart('satyanarayan-personal', 851, 'Satyanarayan Katha Puja', 'व्यक्तिगत संकल्प पूजा')">Participate Now</button>
+            </div>
+
+            <div class="package-card">
+                <h3>पति-पत्नी संकल्प पूजा - ₹1051</h3>
+                <ul>
+                    <li>पंडित जी आप और आपके जीवनसाथी के नाम और गोत्र का उच्चारण करेंगे।</li>
+                    <li>वीडियो कॉल के माध्यम से आप दोनों पूजा में लाइव भाग ले सकते हैं।</li>
+                    <li>पूजा का वीडियो (आप दोनों के नाम के साथ) WhatsApp पर भेजा जाएगा।</li>
+                    <li>फल, मिठाई और मेवा अर्पित किए जाएंगे और प्रसाद आपके पते पर भेजा जाएगा।</li>
+                </ul>
+                <button class="participate-btn" onclick="addToCart('satyanarayan-couple', 1051, 'Satyanarayan Katha Puja', 'पति-पत्नी संकल्प पूजा')">Participate Now</button>
+            </div>
+
+            <div class="package-card">
+                <h3>परिवार संकल्प पूजा - ₹1251</h3>
+                <ul>
+                    <li>पंडित जी आपके पूरे परिवार के नाम और गोत्र का संकल्प में उच्चारण करेंगे।</li>
+                    <li>पूजा में आप वीडियो कॉल के ज़रिए लाइव भाग ले सकते हैं।</li>
+                    <li>पूजा का वीडियो (पूरे परिवार के नाम के संकल्प सहित) WhatsApp पर भेजा जाएगा।</li>
+                    <li>फल, मिठाई और मेवा अर्पित किए जाएंगे और प्रसाद आपके घर के पते पर भेजा जाएगा।</li>
+                </ul>
+                <button class="participate-btn" onclick="addToCart('satyanarayan-family', 1251, 'Satyanarayan Katha Puja', 'परिवार संकल्प पूजा')">Participate Now</button>
+            </div>
+        </div>
+
+        <div class="temple-info">
+            <h2>मंदिर की जानकारी – आदि केशव मंदिर, काशी</h2>
+            <p>आदि केशव मंदिर, काशी (वाराणसी) का एक अत्यंत प्राचीन और दिव्य शक्ति से युक्त मंदिर है। यह मंदिर वरुणा और गंगा नदियों के संगम पर स्थित है और भगवान विष्णु के "आदि" रूप को समर्पित है।</p>
+            
+            <p>पवित्र ग्रंथों के अनुसार, यही वह स्थान है जहाँ भगवान विष्णु ने सबसे पहले काशी में चरण रखा था, और इस भूमि को अपने आशीवाद से पवित्र किया था। यहाँ पूजा करवाने से मोक्ष की प्राप्ति होती है परिवार में शांति आती है और कर्म बंधनों से मुक्ति मिलती है।</p>
+            
+            <p>देशभर से श्रद्धालु यहाँ सत्यनारायण कथा, एकादशी व्रत, और भगवान विष्णु से संबंधित अन्य पूजाएँ करवाने आते हैं खासकर धन, सुख, विवाह, और आध्यात्मिक उन्नति के लिए आशीवाद लेने।</p>
+        </div>
+    </div>
+
+    <!-- Cart Page -->
+    <div id="cartPage" class="cart-page">
+        <button class="back-btn" onclick="goBackFromCart()">← Back</button>
+        
+        <div class="cart-header">
+            <h1>Your Cart</h1>
+        </div>
+
+        <div id="cartItems" class="cart-items">
+            <!-- Cart items will be loaded here -->
+        </div>
+
+        <div class="cart-total">
+            <h3>Total Amount: <span id="totalAmount">₹0</span></h3>
+        </div>
+
+        <button class="pay-btn" onclick="proceedToPay()">Proceed to Pay</button>
+    </div>
+
+    <script>
+        // Global variables
+        let currentPage = 'main';
+        let cart = JSON.parse(localStorage.getItem('pujaCart') || '[]');
+
+        // Navigation functions
+        function showMainPage() {
+            document.getElementById('mainPage').style.display = 'block';
+            document.getElementById('hanumanGarhiDetailsPage').style.display = 'none';
+            document.getElementById('satyanarayanKathaDetailsPage').style.display = 'none';
+            document.getElementById('cartPage').style.display = 'none';
+            currentPage = 'main';
+        }
+
+        function openHanumanGarhiDetails() {
+            document.getElementById('mainPage').style.display = 'none';
+            document.getElementById('hanumanGarhiDetailsPage').style.display = 'block';
+            document.getElementById('satyanarayanKathaDetailsPage').style.display = 'none';
+            document.getElementById('cartPage').style.display = 'none';
+            currentPage = 'hanuman';
+        }
+
+        function openSatyanarayanKathaDetails() {
+            document.getElementById('mainPage').style.display = 'none';
+            document.getElementById('hanumanGarhiDetailsPage').style.display = 'none';
+            document.getElementById('satyanarayanKathaDetailsPage').style.display = 'block';
+            document.getElementById('cartPage').style.display = 'none';
+            currentPage = 'satyanarayan';
+        }
+
+        function showCartPage() {
+            document.getElementById('mainPage').style.display = 'none';
+            document.getElementById('hanumanGarhiDetailsPage').style.display = 'none';
+            document.getElementById('satyanarayanKathaDetailsPage').style.display = 'none';
+            document.getElementById('cartPage').style.display = 'block';
+            currentPage = 'cart';
+            loadCartItems();
+        }
+
+        function goBackFromCart() {
+            if (currentPage === 'cart') {
+                // Go back to the previous page
+                showMainPage(); // You can modify this to remember the previous page
+            }
+        }
+
+        // Cart functions
+        function addToCart(pujaId, price, templeName, pujaName) {
+            const cartItem = {
+                id: pujaId,
+                price: price,
+                temple: templeName,
+                puja: pujaName,
+                image: '/placeholder.svg?height=80&width=80'
+            };
+
+            cart.push(cartItem);
+            localStorage.setItem('pujaCart', JSON.stringify(cart));
+            
+            // Show success message
+            alert('पूजा successfully added to cart!');
+            
+            // Show cart page
+            showCartPage();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            localStorage.setItem('pujaCart', JSON.stringify(cart));
+            loadCartItems();
+        }
+
+        function loadCartItems() {
+            const cartContainer = document.getElementById('cartItems');
+            const totalElement = document.getElementById('totalAmount');
+            
+            if (cart.length === 0) {
+                cartContainer.innerHTML = '<p style="text-align: center; color: #666; padding: 40px;">Your cart is empty</p>';
+                totalElement.textContent = '₹0';
+                return;
+            }
+
+            let total = 0;
+            let cartHTML = '';
+
+            cart.forEach((item, index) => {
+                total += item.price;
+                cartHTML += `
+                    <div class="cart-item">
+                        <img src="${item.image}" alt="${item.temple}" class="cart-item-img">
+                        <div class="cart-item-details">
+                            <h4>${item.temple}</h4>
+                            <p>${item.puja}</p>
+                            <span class="price">₹${item.price}</span>
+                        </div>
+                        <button class="remove-btn" onclick="removeFromCart(${index})">Remove</button>
+                    </div>
+                `;
+            });
+
+            cartContainer.innerHTML = cartHTML;
+            totalElement.textContent = `₹${total}`;
+        }
+
+        function proceedToPay() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+
+            // Here you would typically redirect to a payment form
+            // For now, we'll show an alert
+            alert('Redirecting to payment page...\n\nTotal Amount: ₹' + cart.reduce((sum, item) => sum + item.price, 0));
+            
+            // You can add your payment integration here
+            // For example: window.location.href = 'payment.html';
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            showMainPage();
+        });
+    </script>
+</body>
+</html>

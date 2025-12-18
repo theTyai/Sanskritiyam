@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ब्लॉग | हिन्दू मंदिर पूजा - ऑनलाइन पूजा सेवाएं</title>
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Hind', sans-serif;
+      margin: 0;
+      background-color: #fff8f0;
+      color: #333;
+    }.nav-gradient {
+        background: linear-gradient(to right, #ff9933, #ff5733);
+    }
+
+    nav {
+        z-index: 1000;
+    }
+
+    .filter-buttons, .search-bar {
+      text-align: center;
+      padding: 15px 20px;
+    }
+
+    .filter-buttons button {
+      margin: 5px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background-color: #ffd699;
+      color: #b34700;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .filter-buttons button.active,
+    .filter-buttons button:hover {
+      background-color: #ff8800;
+      color: #fff;
+    }
+
+    .search-bar input {
+      width: 90%;
+      max-width: 500px;
+      padding: 10px 15px;
+      font-size: 16px;
+      border: 2px solid #ffd699;
+      border-radius: 30px;
+      outline: none;
+    }
+
+    .blog-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .blog-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+    }
+
+    .blog-content {
+      padding: 18px;
+    }
+
+    .blog-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0 0 10px;
+      color: #d35400;
+    }
+
+    .blog-desc {
+      font-size: 15px;
+      color: #555;
+    }
+
+    .blog-meta {
+      font-size: 13px;
+      color: #999;
+      margin-top: 10px;
+    }
+
+    .read-more {
+      display: inline-block;
+      margin-top: 12px;
+      font-weight: bold;
+      color: #e65c00;
+      text-decoration: none;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      background: #ffecb3;
+      color: #b34700;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-right: 8px;
+      margin-top: 10px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+    
+    .pagination a.active {
+      background: #c97b00;
+      color: white;
+    }
+
+    /* Floating Book Puja Button */
+    .floating-book-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 1000;
+      background: linear-gradient(135deg, #ff8800, #ff6600);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      padding: 15px 25px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(255, 136, 0, 0.4);
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      animation: pulse 2s infinite;
+    }
+
+    .floating-book-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 25px rgba(255, 136, 0, 0.6);
+      background: linear-gradient(135deg, #ff6600, #ff4400);
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 4px 20px rgba(255, 136, 0, 0.4); }
+      50% { box-shadow: 0 4px 30px rgba(255, 136, 0, 0.7); }
+      100% { box-shadow: 0 4px 20px rgba(255, 136, 0, 0.4); }
+    }
+
+    @media (max-width: 768px) {
+      .floating-book-btn {
+        bottom: 80px;
+        right: 15px;
+        padding: 12px 20px;
+        font-size: 14px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 24px;
+      }
+      header p {
+        font-size: 14px;
+      }
+      .blog-card img {
+        height: 160px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+<nav class="fixed w-full h-18 md:h-20 z-50 bg-white shadow">
+  <div class="container mx-auto px-4 md:px-6 py-2 md:py-4">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-2 sm:gap-3 md:gap-4">
+        <img
+                src="./assets/img/sanskritiyam.png"
+                alt="Om Logo"
+                class="h-12 scale-145 md:h-14"
+              />
+        <div>
+          <h1 class="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-orange-600 leading-tight">
+            संस्कृतियम्
+          </h1>
+         
+        </div>
+      </div>
+
+      <div class="hidden lg:flex space-x-6">
+        <a href="../index.html" class="text-gray-700 hover:text-orange-500 transition">होम</a>
+        <a href="../poojaBooking.html" class="text-gray-700 hover:text-orange-500 transition">पूजाएं</a>
+        <a href="../chadhawa.html" class="text-gray-700 hover:text-orange-500 transition">चढ़ावास</a>
+        <a href="./blog1.html" class="text-gray-700 hover:text-orange-500 transition">ब्लॉग्स</a>
+        <a href="./blog.html">
+          <button class="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-6 py-2.5 rounded-full hover:shadow-lg transition">
+            In English
+          </button>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-4 lg:hidden">
+        <a href="./blog.html">
+          <button class="bg-gradient-to-r from-orange-500 to-orange-600 text-white px-2 py-2 text-[10px] rounded-full hover:shadow-lg transition">
+            In English
+          </button>
+        </a>
+        <button id="mobileMenuBtn" class="text-gray-700">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-white shadow-lg">
+      <div class="flex flex-col space-y-4 p-4">
+        <a href="../index.html" class="text-gray-700 hover:text-orange-500 transition">होम</a>
+        <a href="../poojaBooking.html" class="text-gray-700 hover:text-orange-500 transition">पूजाएं</a>
+        <a href="../chadhawa.html" class="text-gray-700 hover:text-orange-500 transition">चढ़ावास</a>
+        <a href="./blog1.html" class="text-gray-700 hover:text-orange-500 transition">ब्लॉग्स</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ✅ Spacer (Push Content Below Fixed Navbar) -->
+<div class="h-25 md:h-24"></div>
+
+<!-- ✅ Search Bar (Separate from Navbar) -->
+<div class="w-full z-40">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="🔍 ब्लॉग खोजें (जैसे: मंत्र, रक्षा बंधन...)"
+      class="w-full px-4 py-2 border-2 border-orange-500 rounded-full shadow-sm focus:outline-none focus:ring-2 focus:ring-orange-400 text-sm sm:text-base"
+    />
+  </div>
+</div>
+
+<!-- ✅ Bottom Sticky Navigation + Scroll to Puja -->
+<div class="fixed bottom-0 left-0 w-full bg-white shadow-lg border-t border-orange-100 z-50 md:hidden">
+  <!-- 📱 Mobile Bottom Nav -->
+  <div class="container mx-auto px-4 py-2">
+    <div class="flex items-center justify-between">
+      <a href="../index.html" class="flex flex-col items-center transition">
+        <i class="fas fa-home text-md"></i>
+        <span class="text-[10px] mt-0.5">होम</span>
+      </a>
+      <a href="../poojaBooking.html" class="flex flex-col items-center text-orange-600 hover:text-orange-500 transition">
+        <i class="fas fa-om text-md"></i>
+        <span class="text-[10px] mt-0.5">पूजाएं</span>
+      </a>
+      <a href="../chadhawa.html" class="flex flex-col items-center text-gray-600 hover:text-orange-500 transition">
+        <i class="fas fa-gift text-md"></i>
+        <span class="text-[10px] mt-0.5">चढ़ावास</span>
+      </a>
+      <a href="./blog1.html" class="flex flex-col items-center text-gray-600 hover:text-orange-500 transition">
+        <i class="fas fa-blog text-md"></i>
+        <span class="text-[10px] mt-0.5">ब्लॉग्स</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Book Puja Button -->
+<a href="https://hindumandirpuja.com/" class="floating-book-btn">
+  <i class="fas fa-om"></i>
+  <span>पूजा बुक करें</span>
+</a>
+
+<div class="filter-buttons">
+  <button class="active" onclick="filterBlogs('all', this)">सभी</button>
+  <button onclick="filterBlogs('mantra', this)">🔆 मंत्र</button>
+  <button onclick="filterBlogs('puja', this)">🪔 पूजा</button>
+  <button onclick="filterBlogs('festival', this)">🎉 त्यौहार</button>
+  <button onclick="filterBlogs('temple', this)">🪔 मंदिर</button>
+</div>
+
+<section id="blogList" class="blog-container">
+
+  <!-- Blog Card 1 -->
+  <div class="blog-card" data-category="mantra">
+    <img src="https://hindumandirpuja.com/assets/img/landing-page/landing%20page%20Mahamrityunjaya%20Mantra%20Chanting%20&%20Rudrabhishek.png" alt="महा मृत्युंजय मंत्र">
+    <div class="blog-content">
+      <span class="badge">#मंत्र</span>
+      <h2 class="blog-title">महा मृत्युंजय मंत्र के चमत्कारी लाभ</h2>
+      <p class="blog-desc">जानिए कैसे यह मंत्र मृत्यु को भी टाल सकता है और जीवन में सुख-शांति ला सकता है।</p>
+      <p class="blog-meta">लेखक: पंडित शर्मा | 20 मई 2025</p>
+      <a href="Mahamrityunjaya%20Mantra.html" class="read-more">पूरा पढ़ें →</a>
+    </div>
+  </div>
+<!-- Blog Card 3 -->
+  <div class="blog-card" data-category="temple">
+    <img src="https://hindumandirpuja.com/assets/img/landing-page/landing%20page%20Mahamrityunjaya%20Mantra%20Chanting%20&%20Rudrabhishek.png" alt="काशी विश्वनाथ मंदिर">
+    <div class="blog-content">
+      <span class="badge">#मंदिर</span>
+      <span class="badge">#पूजा</span>
+      <h2 class="blog-title">काशी विश्वनाथ मंदिर, काशी</h2>
+      <p class="blog-desc">काशी विश्वनाथ मंदिर का महत्व और कथा </p>
+      <p class="blog-meta">लेखक: पंडित भारद्वाज | 28 मई 2025</p>
+      <a href="https://hindumandirpuja.com/Blogs/Kashi%20Vishwanath-mandir.html" class="read-more">पूरा पढ़ें →</a>
+    </div>
+  </div>
+
+  <!-- Blog Card 2 -->
+  <div class="blog-card" data-category="puja">
+    <img src="https://hindumandirpuja.com/assets/img/landing-page/landing%20page%20Mahamrityunjaya%20Mantra%20Chanting%20&%20Rudrabhishek.png" alt="श्रावण मास">
+    <div class="blog-content">
+      <span class="badge">#पूजा</span>
+      <h2 class="blog-title">श्रावण मास में पूजा का विशेष महत्व</h2>
+      <p class="blog-desc">श्रावण मास में भगवान शिव की पूजा से जीवन में मिलती है सिद्धि और सौभाग्य।</p>
+      <p class="blog-meta">लेखक: आचार्य मिश्रा | 18 मई 2025</p>
+      <a href="Shravan%20Maas%20puja.html" class="read-more">पूरा पढ़ें →</a>
+    </div>
+  </div>
+
+  <!-- Blog Card 3 -->
+  <div class="blog-card" data-category="temple">
+    <img src="https://hindumandirpuja.com/assets/img/landing-page/landing%20page%20Mahamrityunjaya%20Mantra%20Chanting%20&%20Rudrabhishek.png" alt="संतानेश्वर महादेव मंदिर">
+    <div class="blog-content">
+      <span class="badge">#मंदिर</span>
+      <span class="badge">#पूजा</span>
+      <h2 class="blog-title">संतानेश्वर महादेव मंदिर, काशी</h2>
+      <p class="blog-desc">संतान की प्राप्ति के लिए आस्था का अनमोल केंद्र</p>
+      <p class="blog-meta">लेखक: पंडित भारद्वाज | 28 मई 2025</p>
+      <a href="Santaneshwar%20Mahadev%20mandir.html" class="read-more">पूरा पढ़ें →</a>
+    </div>
+  </div>
+
+<!-- Blog Card 3 -->
+  <div class="blog-card" data-category="temple">
+    <img src="https://hindumandirpuja.com/assets/img/landing-page/landing%20page%20Mahamrityunjaya%20Mantra%20Chanting%20&%20Rudrabhishek.png" alt="काशी विश्वनाथ मंदिर">
+    <div class="blog-content">
+      <span class="badge">#मंदिर</span>
+      <span class="badge">#पूजा</span>
+      <h2 class="blog-title">संकट मोचन हनुमान मंदिर, काशी</h2>
+      <p class="blog-desc">संकट मोचन हनुमान मंदिर वाराणसी का महत्व और कथा </p>
+      <p class="blog-meta">लेखक: पंडित भारद्वाज | 28 मई 2025</p>
+      <a href="https://hindumandirpuja.com/Blogs/Sankat%20Mochan%20Hanuman%20mandir%20Varanasi.html" class="read-more">पूरा पढ़ें →</a>
+    </div>
+  </div>
+  <!-- Blog Card 4 -->
+  <div class="blog-card" data-category="festival">
+    <img src="https://hindumandirpuja.com/assets/img/landing-page/landing%20page%20Mahamrityunjaya%20Mantra%20Chanting%20&%20Rudrabhishek.png" alt="रक्षा बंधन">
+    <div class="blog-content">
+      <span class="badge">#त्यौहार</span>
+      <h2 class="blog-title">रक्षा बंधन का आध्यात्मिक महत्व</h2>
+      <p class="blog-desc">कैसे यह पर्व भाई-बहन के रिश्ते को मजबूती देने के साथ आध्यात्मिक ऊर्जा भी प्रदान करता है।</p>
+      <p class="blog-meta">लेखक: गुरुजी पाठक | 15 मई 2025</p>
+      <a href="Shravan%20Maas%20puja.html" class="read-more">पूरा पढ़ें →</a>
+    </div>
+  </div>
+
+  <!-- Blog Card 5 -->
+  <div class="blog-card" data-category="temple">
+    <img src="https://hindumandirpuja.com/assets/img/landing-page/landing%20page%20Mahamrityunjaya%20Mantra%20Chanting%20&%20Rudrabhishek.png" alt="काशी विश्वनाथ">
+    <div class="blog-content">
+      <span class="badge">#मंदिर</span>
+      <span class="badge">#पूजा</span>
+      <h2 class="blog-title">मंदिर का महत्व और ऑनलाइन पूजा का आध्यात्मिक</h2>
+      <p class="blog-desc">डिजिटल भक्ति का अर्थ है — अपने घर पर रहकर भी प्रभु से उतनी ही गहराई से जुड़ना जितनी मंदिर में जाकर जुड़ते हैं।</p>
+      <p class="blog-meta">लेखक: पंडित भारद्वाज | 21 मई 2025</p>
+      <a href="mandir -mahatva-online-puja.html" class="read-more">पूरा पढ़ें →</a>
+    </div>
+  </div>
+
+</section>
+
+<script>
+  // Mobile menu functionality
+  const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  let isMenuOpen = false;
+
+  mobileMenuBtn.addEventListener("click", () => {
+    isMenuOpen = !isMenuOpen;
+    mobileMenu.classList.toggle("hidden");
+    const menuIcon = mobileMenuBtn.querySelector("i");
+    menuIcon.classList.remove(isMenuOpen ? "fa-bars" : "fa-times");
+    menuIcon.classList.add(isMenuOpen ? "fa-times" : "fa-bars");
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target) && isMenuOpen) {
+      mobileMenu.classList.add("hidden");
+      const menuIcon = mobileMenuBtn.querySelector("i");
+      menuIcon.classList.remove("fa-times");
+      menuIcon.classList.add("fa-bars");
+      isMenuOpen = false;
+    }
+  });
+
+  // Blog filtering functionality
+  function filterBlogs(category, btn) {
+    const cards = document.querySelectorAll('.blog-card');
+    const buttons = document.querySelectorAll('.filter-buttons button');
+    buttons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    cards.forEach(card => {
+      const match = category === 'all' || card.dataset.category === category;
+      card.style.display = match ? 'block' : 'none';
+    });
+    document.getElementById('searchInput').value = '';
+  }
+
+  // Search functionality
+  document.getElementById('searchInput').addEventListener('input', function () {
+    const value = this.value.toLowerCase();
+    const cards = document.querySelectorAll('.blog-card');
+
+    cards.forEach(card => {
+      const title = card.querySelector('.blog-title').innerText.toLowerCase();
+      const desc = card.querySelector('.blog-desc').innerText.toLowerCase();
+      if (title.includes(value) || desc.includes(value)) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    document.querySelectorAll('.filter-buttons button').forEach(b => b.classList.remove('active'));
+  });
+</script>
+
+<div class="pagination flex justify-center mt-8 space-x-2 pb-20 md:pb-8">
+  <a href="#" class="px-4 py-2 mx-1 border rounded bg-orange-600 text-white">1</a>
+  <a href="#" class="px-4 py-2 mx-1 border rounded bg-white text-orange-600">2</a>
+  <a href="#" class="px-4 py-2 mx-1 border rounded bg-white text-orange-600">3</a>
+</div>
+
+<!-- फुटर -->
+<footer class="bg-[#FEF7ED] text-black pt-16 pb-6">
+    <div class="container mx-auto px-4 md:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="space-y-4">
+                <div class="flex justify-center items-center gap-2">
+                    <img src="../assets/img/Hindu Mandir Puja logo (2).png" alt="हिंदू मंदिर पूजा लोगो" class="h-16"/>
+                    <h2 class="text-xl font-bold">हिंदू मंदिर पूजा</h2>
+                </div>
+                <p class="text-gray-900">Hindu Mandir Puja is a devotional platform that connects you with temples, pandits, and pilgrimage sites in India.</p>
+                <p class="text-gray-900">Made with 🙏 in India</p>
+            </div>
+            
+            <div>
+                <h3 class="text-xl font-bold mb-4">Hindu Mandir Puja</h3>
+                <div class="space-y-2">
+                    <a href="../poojaBooking.html" class="block text-gray-900 hover:text-black transition">Pooja</a>
+                    <a href="../chadhawa.html" class="block text-gray-900 hover:text-black transition">chadhavas</a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-xl font-bold mb-4">Legal</h3>
+                <div class="space-y-2">
+                    <a href="../PrivacyPolicy.html" class="block text-gray-900 hover:text-black transition">Privacy Policy</a>
+                    <a href="../TermsandCondition.html" class="block text-gray-900 hover:text-black transition">Terms & Conditions</a>
+                    <a href="../ReturnPolicy.html" class="block text-gray-900 hover:text-black transition">Return & Refund Policy</a>
+                    <a href="../Shipingpolicy.html" class="block text-gray-900 hover:text-black transition">Shipping Policy</a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-xl font-bold mb-4">Follow Us</h3>
+                <div class="flex gap-4 mb-6">
+                    <a href="#" class="text-gray-900 hover:text-black transition"><i class="fab fa-youtube text-xl"></i></a>
+                    <a href="#" class="text-gray-900 hover:text-black transition"><i class="fab fa-meta text-xl"></i></a>
+                    <a href="#" class="text-gray-900 hover:text-black transition"><i class="fab fa-instagram text-xl"></i></a>
+                    <a href="#" class="text-gray-900 hover:text-black transition"><i class="fab fa-x-twitter text-xl"></i></a>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Contact</h3>
+                <div class="space-y-2 text-gray-900">
+                    <p>वाराणसी U.P  221001</p>
+                    <p>मोबाइल नंबर 8009018678</p>
+                    <p>📧 hindumandirpuja@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-12 pt-6 text-center text-gray-900">
+            &copy; 2024 Hindu Mandir Puja Private Limited
+        </div>
+    </div>
+</footer>
+</body>
+</html>
